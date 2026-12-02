@@ -243,6 +243,16 @@ def amazon_links(fragment):
     return re.sub(r"\s*\[\[AMAZON:([^\]]{2,120})\]\]", repl, fragment)
 
 
+def retag_existing():
+    """Add the affiliate tag to Amazon search links published before the tag existed (links without '&')."""
+    tag = html.escape(urllib.parse.quote(TAG, safe="-_."))
+    for f in DOCS.glob("*.html"):
+        old = f.read_text(encoding="utf-8")
+        new = re.sub(r'(href="https://www\.amazon\.co\.uk/s\?k=[^"&]*)"', rf'\1&amp;tag={tag}"', old)
+        if new != old:
+            write(f, new)
+
+
 def slugify(s):
     s = re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
     return s[:70].strip("-") or "guide"
@@ -377,6 +387,8 @@ def main():
     state, first = load_state()
     if first:
         base_pages()
+    if TAG:
+        retag_existing()
     if len(state["topics"]) < PER_RUN + 2:
         topics, _ = make_plan(state)
         state["topics"] += [t for t in topics if t not in state["topics"]]
