@@ -32,6 +32,7 @@ API_KEY = os.environ.get("GEMINI_API_KEY", "").strip().lstrip("\ufeff")
 TAG = os.environ.get("AFFILIATE_TAG", "").strip()
 TG_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip().lstrip("\ufeff")
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "").strip().lstrip("\ufeff")
+TAVILY_KEY = os.environ.get("TAVILY_API_KEY", "").strip().lstrip("\ufeff")
 DRY = os.environ.get("DRY_RUN") == "1"
 MODELS = [m for m in [os.environ.get("GEMINI_MODEL", "").strip(),
                       "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-flash-latest"] if m]
@@ -44,7 +45,7 @@ DISCLOSURE = ("This article was prepared with the help of AI based on publicly a
 
 SYSTEM = """You are the author and editor of an honest buying-guide website for shoppers in the United Kingdom.
 Rules you must follow without exception:
-- Write only what is supported by sources you found with Google Search. Never claim personal testing:
+- Write only what is supported by the numbered SOURCES given to you. Never claim personal testing:
   no "we tested", "I used", "in our experience", no invented reviews, ratings, prices, specs or statistics.
 - If a fact (price, spec) is uncertain or may have changed, say so and tell the reader to check the current listing.
 - Always state real downsides, and say clearly who a product is NOT for.
@@ -66,15 +67,13 @@ def http_json(url, payload=None, headers=None, timeout=180):
         return json.loads(r.read().decode())
 
 
-def gemini(prompt, search=True, max_tokens=16384):
-    """Returns (text, sources). Tries models in order; retries on rate limits."""
+def gemini(prompt, max_tokens=16384):
+    """Returns (text, model). No Google Search tool: it is not in the free tier. Tries models in order."""
     body = {
         "systemInstruction": {"parts": [{"text": SYSTEM}]},
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.5, "maxOutputTokens": max_tokens},
+        "generationConfig": {"temperature": 0.4, "maxOutputTokens": max_tokens},
     }
-    if search:
-        body["tools"] = [{"google_search": {}}]
     last = None
     for model in MODELS:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -85,9 +84,7 @@ def gemini(prompt, search=True, max_tokens=16384):
                 text = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
                 if not text.strip():
                     raise AgentError(f"empty answer from {model} (finishReason={cand.get('finishReason')})")
-                chunks = cand.get("groundingMetadata", {}).get("groundingChunks", []) or []
-                sources = [c["web"] for c in chunks if "web" in c]
-                return text, sources, model
+                return text, model
             except urllib.error.HTTPError as e:
                 msg = e.read().decode(errors="replace")[:300]
                 last = f"HTTP {e.code} from {model}: {msg}"
@@ -108,24 +105,20 @@ def gemini(prompt, search=True, max_tokens=16384):
     raise AgentError(last or "Gemini call failed")
 
 
-def resolve_url(u):
-    """Grounding links are Google redirects; resolve to the real page URL."""
-    for method in ("HEAD", "GET"):
-        try:
-            req = urllib.request.Request(u, method=method, headers={"User-Agent": "Mozilla/5.0 (compatible; uk-buying-guides-bot)"})
-            with urllib.request.urlopen(req, timeout=20) as r:
-                final = r.geturl()
-                if "grounding-api-redirect" not in final:
-                    return final
-        except urllib.error.HTTPError as e:
-            loc = e.headers.get("Location") if e.headers else None
-            if loc and "grounding-api-redirect" not in loc:
-                return loc
-            if e.url and "grounding-api-redirect" not in e.url:
-                return e.url
-        except Exception:
-            pass
-    return None
+def tavily(query, n=6):
+    """Real web search (Tavily free plan, 1 credit per call). Returns [{title, url, text}]."""
+    try:
+        res = http_json("https://api.tavily.com/search",
+                        {"query": query, "max_results": n, "include_raw_content": True, "country": "united kingdom"},
+                        {"Authorization": f"Bearer {TAVILY_KEY}"}, timeout=60)
+    except urllib.error.HTTPError as e:
+        raise AgentError(f"Tavily HTTP {e.code}: {e.read().decode(errors='replace')[:200]}")
+    out = []
+    for r in res.get("results", []):
+        text = (r.get("raw_content") or r.get("content") or "").strip()
+        if r.get("url") and len(text) > 300:
+            out.append({"title": (r.get("title") or r["url"]).strip(), "url": r["url"], "text": text})
+    return out
 
 
 def telegram(text):
@@ -261,27 +254,42 @@ def field(text, name):
 
 def make_plan(state):
     done = [a["title"] for a in state["articles"]]
-    text, _, model = gemini(f"""Today is {TODAY}. Propose 30 specific buying-guide topics that UK shoppers actually search for
+    text, model = gemini(f"""Today is {TODAY}. Propose 30 specific buying-guide topics that UK shoppers actually search for
 (e.g. "Best air fryers for small kitchens in the UK"). Prefer evergreen, practical home, kitchen, tech-accessory, DIY,
 baby, pet and outdoor categories that are sold on Amazon.co.uk. Avoid medical devices, supplements, weapons, adult
 products and anything regulated. Do not repeat these existing titles: {json.dumps(done)}.
-Output exactly 30 lines, each line just the topic, no numbering, nothing else.""", search=False, max_tokens=4096)
+Output exactly 30 lines, each line just the topic, no numbering, nothing else.""", max_tokens=4096)
     topics = [re.sub(r"^[\s\-\*\d\.\)]+", "", l).strip() for l in text.splitlines()]
     return [t for t in topics if len(t) > 10][:30], model
 
 
-def write_article(topic, state):
+def gather_sources(topic):
+    """2 Tavily searches -> up to 8 unique real pages, text trimmed to keep Gemini input small."""
+    seen, out = set(), []
+    for q in (f"{topic} UK", f"{topic} review pros cons UK"):
+        for r in tavily(q):
+            if r["url"] not in seen and len(out) < 8:
+                seen.add(r["url"])
+                out.append({**r, "text": r["text"][:5000]})
+    return out
+
+
+def source_pack(sources):
+    return "\n\n".join(f"[{i}] {s['title']}\nURL: {s['url']}\n{s['text']}" for i, s in enumerate(sources, 1))
+
+
+def write_article(topic, state, pack):
+    """Writer agent: drafts the guide only from the given sources."""
     done = [a["title"] for a in state["articles"]]
-    prompt = f"""Today is {TODAY}. Research with Google Search and write a buying guide for UK shoppers on:
-"{topic}"
+    return gemini(f"""Today is {TODAY}. Write a buying guide for UK shoppers on: "{topic}"
 Already published (do not duplicate): {json.dumps(done)}
 
+Use ONLY the numbered SOURCES below. After each factual claim add its source number like [2] or [1, 4].
 Requirements:
 - 1200-2000 words. Structure: short intro; "How to choose" criteria; a comparison table (HTML <table>) of 3-6
-  products that sources actually recommend; a section per product with pros, cons, who it suits and who it does
-  NOT suit; a short verdict.
-- Only use products, facts and figures you found in search results. Do not invent prices; if you mention a price,
-  say it is approximate and may change.
+  products that the sources actually recommend; a section per product with pros, cons, who it suits and who it
+  does NOT suit; a short verdict.
+- Do not invent products, prices, specs or ratings. If you mention a price, say it is approximate and may change.
 - Right after each product's name the first time it appears in its own section, add the marker
   [[AMAZON:Brand Model]] with the exact product name (it becomes a search link). Do not write any URLs yourself.
 - Do not add a sources section (it is added automatically).
@@ -294,8 +302,48 @@ WHY_RU: <1-2 sentences in Russian: why this topic is useful for UK shoppers now>
 CAVEATS_RU: <in Russian: honest caveats about the sources/data, or "—">
 NEXT_RU: <in Russian: a short suggestion for tomorrow's topic>
 ---HTML---
-<the article body as an HTML fragment using h2, h3, p, ul, li, table, strong, em; no h1, no html/head/body tags>"""
-    return gemini(prompt, search=True)
+<the article body as an HTML fragment using h2, h3, p, ul, li, table, strong, em; no h1, no html/head/body tags>
+
+SOURCES:
+{pack}""")
+
+
+def edit_article(draft, pack):
+    """Editor agent: fact-checks the draft against the same sources and removes anything unsupported."""
+    text, model = gemini(f"""You are the fact-checking editor. Check the DRAFT below against the numbered SOURCES.
+- Delete or correct every claim, number, price, spec, rating or product that the cited sources do not support.
+- Delete any wording that implies personal testing ("we tested", "I used", "in our experience", "hands-on").
+- Make sure every product has real cons and a "not for" line; keep the [n] citations and [[AMAZON:...]] markers.
+- Do not add new facts. Keep British English and the same HTML structure.
+Output format, exactly:
+EDITOR_NOTES_RU: <in Russian, one or two sentences: what you removed or fixed, or "правок нет">
+---HTML---
+<the corrected HTML fragment>
+
+DRAFT:
+{draft}
+
+SOURCES:
+{pack}""")
+    if "---HTML---" not in text:
+        raise AgentError(f"редактор вернул ответ не в том формате ({model})")
+    head, body = text.split("---HTML---", 1)
+    return clean_fragment(body), field(head, "EDITOR_NOTES_RU")
+
+
+def clean_fragment(body):
+    return re.sub(r"^```(?:html)?|```$", "", body.strip(), flags=re.M).strip()
+
+
+def link_citations(body, sources):
+    """Turn [n] / [n, m] into links to the source list; return body and the cited numbers."""
+    cited = set()
+
+    def repl(m):
+        nums = [int(x) for x in re.findall(r"\d+", m.group(1)) if 1 <= int(x) <= len(sources)]
+        cited.update(nums)
+        return "".join(f'<sup><a href="#src-{n}">[{n}]</a></sup>' for n in nums)
+    return re.sub(r"\[(\d{1,2}(?:\s*,\s*\d{1,2})*)\]", repl, body), cited
 
 
 def word_count(fragment):
@@ -319,8 +367,8 @@ def save_state(state):
 
 
 def main():
-    if not API_KEY:
-        raise AgentError("GEMINI_API_KEY is not set")
+    if not (API_KEY and TAVILY_KEY):
+        raise AgentError("GEMINI_API_KEY или TAVILY_API_KEY не задан")
     problems = []
     if not TAG:
         problems.append("⚠️ Тег Amazon ещё не подключён (ссылки без партнёрского тега).")
@@ -334,34 +382,27 @@ def main():
             raise AgentError("не удалось составить план тем")
 
     topic = state["topics"].pop(0)
-    text, sources, model = write_article(topic, state)
+    sources = gather_sources(topic)
+    if len(sources) < 3:
+        raise AgentError(f"поиск нашёл только {len(sources)} источника(ов) — статья не опубликована (правило: только по источникам)")
+    pack = source_pack(sources)
+    text, model = write_article(topic, state, pack)
     if "---HTML---" not in text:
-        raise AgentError(f"модель вернула ответ не в том формате ({model})")
-    head, body = text.split("---HTML---", 1)
-    body = re.sub(r"^```(?:html)?|```$", "", body.strip(), flags=re.M).strip()
+        raise AgentError(f"писатель вернул ответ не в том формате ({model})")
+    head, draft = text.split("---HTML---", 1)
     title = field(head, "TITLE") or topic
     desc = field(head, "DESCRIPTION")[:160]
     why, caveats, nxt = field(head, "WHY_RU"), field(head, "CAVEATS_RU"), field(head, "NEXT_RU")
-
-    # sources: only real search results from grounding metadata
-    seen, src_items = set(), []
-    for s in sources:
-        real = resolve_url(s.get("uri", ""))
-        label = s.get("title", "source")
-        key = real or label
-        if key in seen:
-            continue
-        seen.add(key)
-        src_items.append(f'<li><a href="{html.escape(real)}" rel="nofollow noopener" target="_blank">{html.escape(label)}</a></li>'
-                         if real else f"<li>{html.escape(label)}</li>")
-    if not src_items:
-        state["topics"].insert(0, topic)
-        raise AgentError("поиск не вернул источников — статья не опубликована (правило: только по источникам)")
+    body, editor_notes = edit_article(clean_fragment(draft), pack)
 
     body = amazon_links(sanitize(body))
+    body, cited = link_citations(body, sources)
+    if len(cited) < 2:
+        raise AgentError(f"в статье ссылки только на {len(cited)} источник(а) — не опубликована")
+    src_items = [f'<li value="{n}" id="src-{n}"><a href="{html.escape(sources[n-1]["url"])}" rel="nofollow noopener" '
+                 f'target="_blank">{html.escape(sources[n-1]["title"])}</a></li>' for n in sorted(cited)]
     words = word_count(body)
     if words < 800:
-        state["topics"].insert(0, topic)
         raise AgentError(f"статья слишком короткая ({words} слов) — не опубликована")
     if words > 2300:
         problems.append(f"Статья длиннее плана: {words} слов.")
@@ -377,7 +418,7 @@ def main():
 <p class="meta">Published {TODAY} · about {words} words · AI-written from public sources</p>
 {body}
 <h2>Sources</h2>
-<p class="meta">Pages found through Google Search and used to prepare this guide:</p>
+<p class="meta">Web pages found through search and cited in this guide:</p>
 <ol class="sources">
 {chr(10).join(src_items)}
 </ol>
@@ -399,6 +440,7 @@ def main():
 - Слов: {words}; источников: {len(src_items)}; модель: {model}
 - Почему эта тема: {why or '—'}
 - Оговорки: {caveats or '—'}
+- Редактор: {editor_notes or '—'}
 - Проблемы: {'; '.join(problems) or '—'}
 - План на завтра: {nxt or (state['topics'][0] if state['topics'] else '—')}
 """)
@@ -408,6 +450,7 @@ def main():
 📝 Опубликовано: <a href="{e(url)}">{e(title)}</a>
 📚 Всего статей: {len(state['articles'])}
 💡 Почему эта тема: {e(why or '—')}
+✏️ Редактор: {e(editor_notes or '—')}
 ⚠️ Проблемы и честные оговорки: {e(' '.join(all_problems) or '—')}
 🎯 План на завтра: {e(state['topics'][0] if state['topics'] else (nxt or '—'))}
 🙋 Нужно одобрение: —
@@ -422,8 +465,9 @@ if __name__ == "__main__":
         msg = str(ex)
         if API_KEY:
             msg = msg.replace(API_KEY, "***")
-        if TG_TOKEN:
-            msg = msg.replace(TG_TOKEN, "***")
+        for secret in (TG_TOKEN, TAVILY_KEY):
+            if secret:
+                msg = msg.replace(secret, "***")
         print("ERROR:", type(ex).__name__, msg[:500])
         telegram(f"⚠️ <b>Отчёт за {TODAY}</b>\nСтатья сегодня не опубликована.\nПричина: {html.escape(type(ex).__name__ + ': ' + msg[:600])}")
         sys.exit(1)
