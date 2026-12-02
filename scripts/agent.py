@@ -28,13 +28,13 @@ LOGS = ROOT / "logs"
 
 SITE_NAME = "UK Buying Guides"
 SITE_URL = os.environ.get("SITE_URL", "https://montel10.github.io/uk-buying-guides").rstrip("/")
-API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+API_KEY = os.environ.get("GEMINI_API_KEY", "").strip().lstrip("\ufeff")
 TAG = os.environ.get("AFFILIATE_TAG", "").strip()
-TG_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+TG_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip().lstrip("\ufeff")
+TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "").strip().lstrip("\ufeff")
 DRY = os.environ.get("DRY_RUN") == "1"
 MODELS = [m for m in [os.environ.get("GEMINI_MODEL", "").strip(),
-                      "gemini-2.5-flash", "gemini-flash-latest", "gemini-2.0-flash"] if m]
+                      "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-flash-latest"] if m]
 
 TODAY = dt.datetime.now(dt.timezone.utc).date().isoformat()
 
@@ -96,8 +96,8 @@ def gemini(prompt, search=True, max_tokens=16384):
                 if e.code in (429, 500, 503) and attempt < 2:
                     time.sleep(40 * (attempt + 1))
                     continue
-                if e.code == 429:
-                    break
+                if e.code in (429, 500, 503):
+                    break  # overloaded or out of quota: try next model
                 raise AgentError(last)
             except (urllib.error.URLError, TimeoutError) as e:
                 last = f"network error with {model}: {e}"
