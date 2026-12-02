@@ -37,6 +37,7 @@ DRY = os.environ.get("DRY_RUN") == "1"
 MODELS = [m for m in [os.environ.get("GEMINI_MODEL", "").strip(),
                       "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-flash-latest"] if m]
 
+PER_RUN = int(os.environ.get("ARTICLES_PER_RUN", "3"))
 TODAY = dt.datetime.now(dt.timezone.utc).date().isoformat()
 
 DISCLOSURE = ("This article was prepared with the help of AI based on publicly available sources. "
@@ -375,16 +376,59 @@ def main():
     state, first = load_state()
     if first:
         base_pages()
-    if len(state["topics"]) < 3:
+    if len(state["topics"]) < PER_RUN + 2:
         topics, _ = make_plan(state)
         state["topics"] += [t for t in topics if t not in state["topics"]]
         if not state["topics"]:
             raise AgentError("не удалось составить план тем")
 
-    topic = state["topics"].pop(0)
+    done, failed = [], []
+    for i in range(PER_RUN):
+        if not state["topics"]:
+            break
+        topic = state["topics"].pop(0)
+        try:
+            done.append(publish_one(topic, state, first))
+            save_state(state)  # keep progress even if a later article fails
+        except AgentError as ex:
+            state["topics"].append(topic)  # retry this topic later, after the others
+            failed.append(f"«{topic}»: {ex}")
+        if i < PER_RUN - 1:
+            time.sleep(30)  # stay under free-tier per-minute limits
+    if not done:
+        raise AgentError("ни одна статья не опубликована. " + " | ".join(failed))
+    for a in done:
+        problems += a["problems"]
+    problems += [f"Не опубликовано {f}" for f in failed]
+    state["history"].append(f"{TODAY}: опубликовано {len(done)} из {PER_RUN}" + (f", ошибок: {len(failed)}" if failed else ""))
+    save_state(state)
+
+    nxt = state["topics"][0] if state["topics"] else "—"
+    write(LOGS / f"{TODAY}.md", f"# Лог {TODAY}\n\n" + "\n".join(
+        f"## {a['title']}\n- Ссылка: {a['url']}\n- Тема из плана: {a['topic']}\n- Слов: {a['words']}; источников: "
+        f"{a['sources']}; модель: {a['model']}\n- Почему эта тема: {a['why'] or '—'}\n- Оговорки: {a['caveats'] or '—'}\n"
+        f"- Редактор: {a['editor'] or '—'}\n" for a in done)
+        + f"\n## Итог\n- Проблемы: {'; '.join(problems) or '—'}\n- План на завтра: {nxt}\n")
+    e = html.escape
+    items = "\n".join(f'• <a href="{e(a["url"])}">{e(a["title"])}</a> ({a["words"]} слов, {a["sources"]} ист.)\n'
+                      f'  💡 {e(a["why"] or "—")}\n  ✏️ Редактор: {e(a["editor"] or "—")}' for a in done)
+    caveats = " ".join(a["caveats"] for a in done if a["caveats"] and a["caveats"] != "—")
+    telegram(f"""📊 <b>Отчёт за {TODAY}</b>
+📝 Опубликовано {len(done)} из {PER_RUN}:
+{items}
+📚 Всего статей: {len(state['articles'])}
+⚠️ Проблемы и честные оговорки: {e(' '.join(problems + ([caveats] if caveats else [])) or '—')}
+🎯 План на завтра: {e(nxt)}
+🙋 Нужно одобрение: —
+💷 Доход: агент его не видит, смотри кабинет Amazon Associates.""")
+
+
+def publish_one(topic, state, first):
+    """Writer + editor for one topic. Raises AgentError (nothing written) if any honesty check fails."""
+    problems = []
     sources = gather_sources(topic)
     if len(sources) < 3:
-        raise AgentError(f"поиск нашёл только {len(sources)} источника(ов) — статья не опубликована (правило: только по источникам)")
+        raise AgentError(f"поиск нашёл только {len(sources)} источника(ов) (правило: только по источникам)")
     pack = source_pack(sources)
     text, model = write_article(topic, state, pack)
     if "---HTML---" not in text:
@@ -392,22 +436,22 @@ def main():
     head, draft = text.split("---HTML---", 1)
     title = field(head, "TITLE") or topic
     desc = field(head, "DESCRIPTION")[:160]
-    why, caveats, nxt = field(head, "WHY_RU"), field(head, "CAVEATS_RU"), field(head, "NEXT_RU")
+    why, caveats = field(head, "WHY_RU"), field(head, "CAVEATS_RU")
     body, editor_notes = edit_article(clean_fragment(draft), pack)
 
     body = amazon_links(sanitize(body))
     body, cited = link_citations(body, sources)
     if len(cited) < 2:
-        raise AgentError(f"в статье ссылки только на {len(cited)} источник(а) — не опубликована")
+        raise AgentError(f"в статье ссылки только на {len(cited)} источник(а)")
     src_items = [f'<li value="{n}" id="src-{n}"><a href="{html.escape(sources[n-1]["url"])}" rel="nofollow noopener" '
                  f'target="_blank">{html.escape(sources[n-1]["title"])}</a></li>' for n in sorted(cited)]
     words = word_count(body)
     if words < 800:
-        raise AgentError(f"статья слишком короткая ({words} слов) — не опубликована")
+        raise AgentError(f"статья слишком короткая ({words} слов)")
     if words > 2300:
-        problems.append(f"Статья длиннее плана: {words} слов.")
+        problems.append(f"«{title}» длиннее плана: {words} слов.")
     if "amazon.co.uk/s?" not in body:
-        problems.append("В статье нет ссылок на Amazon (модель не отметила товары).")
+        problems.append(f"В «{title}» нет ссылок на Amazon.")
 
     slug = slugify(title)
     if any(a["slug"] == slug for a in state["articles"]):
@@ -430,32 +474,8 @@ def main():
         base_pages()
     render_index(state)
     state["history"].append(f"{TODAY}: опубликовано «{title}» ({words} слов, {len(src_items)} источников, {model})")
-    save_state(state)
-
-    url = f"{SITE_URL}/{slug}.html"
-    write(LOGS / f"{TODAY}.md", f"""# Лог {TODAY}
-
-- Тема из плана: {topic}
-- Опубликовано: [{title}]({url})
-- Слов: {words}; источников: {len(src_items)}; модель: {model}
-- Почему эта тема: {why or '—'}
-- Оговорки: {caveats or '—'}
-- Редактор: {editor_notes or '—'}
-- Проблемы: {'; '.join(problems) or '—'}
-- План на завтра: {nxt or (state['topics'][0] if state['topics'] else '—')}
-""")
-    e = html.escape
-    all_problems = [p for p in problems] + ([caveats] if caveats and caveats != "—" else [])
-    telegram(f"""📊 <b>Отчёт за {TODAY}</b>
-📝 Опубликовано: <a href="{e(url)}">{e(title)}</a>
-📚 Всего статей: {len(state['articles'])}
-💡 Почему эта тема: {e(why or '—')}
-✏️ Редактор: {e(editor_notes or '—')}
-⚠️ Проблемы и честные оговорки: {e(' '.join(all_problems) or '—')}
-🎯 План на завтра: {e(state['topics'][0] if state['topics'] else (nxt or '—'))}
-🙋 Нужно одобрение: —
-💷 Доход: агент его не видит, смотри кабинет Amazon Associates.
-🌐 Сайт обновится через 1–2 минуты после публикации.""")
+    return {"title": title, "topic": topic, "url": f"{SITE_URL}/{slug}.html", "words": words, "sources": len(src_items),
+            "model": model, "why": why, "caveats": caveats, "editor": editor_notes, "problems": problems}
 
 
 if __name__ == "__main__":
@@ -469,5 +489,5 @@ if __name__ == "__main__":
             if secret:
                 msg = msg.replace(secret, "***")
         print("ERROR:", type(ex).__name__, msg[:500])
-        telegram(f"⚠️ <b>Отчёт за {TODAY}</b>\nСтатья сегодня не опубликована.\nПричина: {html.escape(type(ex).__name__ + ': ' + msg[:600])}")
+        telegram(f"⚠️ <b>Отчёт за {TODAY}</b>\nСегодня ничего не опубликовано.\nПричина: {html.escape(type(ex).__name__ + ': ' + msg[:600])}")
         sys.exit(1)
