@@ -279,15 +279,15 @@ def source_pack(sources):
     return "\n\n".join(f"[{i}] {s['title']}\nURL: {s['url']}\n{s['text']}" for i, s in enumerate(sources, 1))
 
 
-def write_article(topic, state, pack):
+def write_article(topic, state, pack, note=""):
     """Writer agent: drafts the guide only from the given sources."""
     done = [a["title"] for a in state["articles"]]
-    return gemini(f"""Today is {TODAY}. Write a buying guide for UK shoppers on: "{topic}"
+    return gemini(f"""{note}Today is {TODAY}. Write a buying guide for UK shoppers on: "{topic}"
 Already published (do not duplicate): {json.dumps(done)}
 
 Use ONLY the numbered SOURCES below. After each factual claim add its source number like [2] or [1, 4].
 Requirements:
-- 1200-2000 words. Structure: short intro; "How to choose" criteria; a comparison table (HTML <table>) of 3-6
+- At least 1300 words (target 1400-2000); shorter drafts are rejected. Structure: short intro; "How to choose" criteria; a comparison table (HTML <table>) of 3-6
   products that the sources actually recommend; a section per product with pros, cons, who it suits and who it
   does NOT suit; a short verdict.
 - Do not invent products, prices, specs or ratings. If you mention a price, say it is approximate and may change.
@@ -316,6 +316,7 @@ def edit_article(draft, pack):
 - Delete any wording that implies personal testing ("we tested", "I used", "in our experience", "hands-on").
 - Make sure every product has real cons and a "not for" line; keep the [n] citations and [[AMAZON:...]] markers.
 - Do not add new facts. Keep British English and the same HTML structure.
+- Do not shorten or summarise supported text: only remove what the sources do not support.
 Output format, exactly:
 EDITOR_NOTES_RU: <in Russian, one or two sentences: what you removed or fixed, or "правок нет">
 ---HTML---
@@ -433,6 +434,15 @@ def publish_one(topic, state, first):
     text, model = write_article(topic, state, pack)
     if "---HTML---" not in text:
         raise AgentError(f"писатель вернул ответ не в том формате ({model})")
+    n = word_count(text.split("---HTML---", 1)[1])
+    if n < 1300:  # one retry: ask for a fuller draft from the same sources, keep the longer one
+        time.sleep(20)
+        text2, model2 = write_article(topic, state, pack, note=(
+            f"Your previous draft was only {n} words. Write the full guide with at least 1300 words by covering the "
+            "sources in more depth (criteria, every product's pros, cons and who it is NOT for). "
+            "Do not pad and do not invent anything.\n\n"))
+        if "---HTML---" in text2 and word_count(text2.split("---HTML---", 1)[1]) > n:
+            text, model = text2, model2
     head, draft = text.split("---HTML---", 1)
     title = field(head, "TITLE") or topic
     desc = field(head, "DESCRIPTION")[:160]
@@ -446,7 +456,7 @@ def publish_one(topic, state, first):
     src_items = [f'<li value="{n}" id="src-{n}"><a href="{html.escape(sources[n-1]["url"])}" rel="nofollow noopener" '
                  f'target="_blank">{html.escape(sources[n-1]["title"])}</a></li>' for n in sorted(cited)]
     words = word_count(body)
-    if words < 800:
+    if words < 1000:
         raise AgentError(f"статья слишком короткая ({words} слов)")
     if words > 2300:
         problems.append(f"«{title}» длиннее плана: {words} слов.")
