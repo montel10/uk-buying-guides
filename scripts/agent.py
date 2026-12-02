@@ -417,7 +417,7 @@ def main():
 📝 Опубликовано {len(done)} из {PER_RUN}:
 {items}
 📚 Всего статей: {len(state['articles'])}
-⚠️ Проблемы и честные оговорки: {e(' '.join(problems + ([caveats] if caveats else [])) or '—')}
+⚠️ Проблемы и честные оговорки:{''.join(chr(10) + '• ' + e(p) for p in problems + ([caveats] if caveats else [])) or ' —'}
 🎯 План на завтра: {e(nxt)}
 🙋 Нужно одобрение: —
 💷 Доход: агент его не видит, смотри кабинет Amazon Associates.""")
