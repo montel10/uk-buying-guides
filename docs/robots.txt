@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://montel10.github.io/uk-buying-guides/sitemap.xml
