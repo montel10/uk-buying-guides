@@ -2,16 +2,15 @@
 
 Обновлено: 2026-12-03
 
-## Опубликовано (4)
+## Опубликовано (6)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
 - 2026-12-03: [Best Draught Excluders for Victorian UK Houses](https://montel10.github.io/uk-buying-guides/best-draught-excluders-for-victorian-uk-houses.html)
+- 2026-12-03: [Best Insulated Water Bottles to Keep Drinks Cold All Day in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-insulated-water-bottles-to-keep-drinks-cold-all-day-in-the-uk-202.html)
+- 2026-12-03: [Best Ergonomic Office Chairs for Working from Home in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-ergonomic-office-chairs-for-working-from-home-in-the-uk-2026-buyi.html)
 
 ## План тем
-- Best slow cookers for large families in the UK
-- Best insulated water bottles to keep drinks cold all day in the UK
-- Best ergonomic office chairs for working from home in the UK
 - Best heated clothes airers for energy-efficient drying in the UK
 - Best dash cams with rear cameras for UK drivers
 - Best travel pushchairs that fit in UK overhead lockers
@@ -35,6 +34,7 @@
 - Best quiet cordless vacuum cleaners for UK homes
 - Best electric toothbrushes for sensitive gums available in the UK
 - Best robot vacuums for homes with pets in the UK
+- Best slow cookers for large families in the UK
 
 ## Последние запуски
 - 2026-12-02: опубликовано «Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)» (1067 слов, 5 источников, gemini-3.5-flash-lite)
@@ -43,3 +43,6 @@
 - 2026-12-02: опубликовано 2 из 3, ошибок: 1
 - 2026-12-03: опубликовано «Best Draught Excluders for Victorian UK Houses» (1189 слов, 6 источников, gemini-3.5-flash-lite)
 - 2026-12-03: опубликовано 1 из 3, ошибок: 2
+- 2026-12-03: опубликовано «Best Insulated Water Bottles to Keep Drinks Cold All Day in the UK (2026 Buying Guide)» (2032 слов, 3 источников, gemini-3.5-flash)
+- 2026-12-03: опубликовано «Best Ergonomic Office Chairs for Working from Home in the UK (2026 Buying Guide)» (1051 слов, 3 источников, gemini-3.5-flash-lite)
+- 2026-12-03: опубликовано 2 из 3, ошибок: 1
