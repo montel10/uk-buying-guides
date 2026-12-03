@@ -151,7 +151,9 @@ def telegram(text):
         with urllib.request.urlopen(req, timeout=30) as r:
             ok = json.loads(r.read().decode()).get("ok")
         print("Telegram report sent:", ok)
-    except Exception as e:  # never print the URL (it contains the token)
+    except urllib.error.HTTPError as e:  # never print the URL (it contains the token)
+        print("Telegram send failed: HTTP", e.code, e.read().decode(errors="replace")[:200])
+    except Exception as e:
         print("Telegram send failed:", type(e).__name__)
 
 

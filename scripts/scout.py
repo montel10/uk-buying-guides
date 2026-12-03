@@ -42,13 +42,9 @@ SOURCES:
 
     links = "\n".join(f'[{i}] <a href="{html.escape(s["url"])}">{html.escape(s["title"][:70])}</a>'
                       for i, s in enumerate(sources, 1))
-    telegram(f"""🔭 <b>Разведка спроса {TODAY}</b>
-{html.escape(text.strip())[:2600]}
-
-📎 Источники:
-{links}
-
-🙋 Это только идеи. Ничего не создаётся и не продаётся без вашего решения.""")
+    # two messages: Telegram limit is 4096 chars and a cut in the middle of an HTML tag is rejected
+    telegram(f"🔭 <b>Разведка спроса {TODAY}</b>\n{html.escape(text.strip()[:3500])}")
+    telegram(f"📎 Источники:\n{links}\n\n🙋 Это только идеи. Ничего не создаётся и не продаётся без вашего решения.")
 
 
 if __name__ == "__main__":
