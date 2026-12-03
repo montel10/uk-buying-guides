@@ -37,6 +37,7 @@ DRY = os.environ.get("DRY_RUN") == "1"
 MODELS = [m for m in [os.environ.get("GEMINI_MODEL", "").strip(),
                       "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-flash-latest"] if m]
 
+START = time.time()
 PER_RUN = int(os.environ.get("ARTICLES_PER_RUN", "3"))
 TODAY = dt.datetime.now(dt.timezone.utc).date().isoformat()
 
@@ -76,6 +77,19 @@ def gemini(prompt, max_tokens=16384):
         "generationConfig": {"temperature": 0.4, "maxOutputTokens": max_tokens},
     }
     last = None
+    for rnd in range(2):
+        if rnd == 1:
+            # every model was overloaded: one more round after a pause, if the run still has time
+            if time.time() - START > 25 * 60:
+                break
+            time.sleep(120)
+        text, model, last = _gemini_round(body, last)
+        if text:
+            return text, model
+    raise AgentError(last or "Gemini call failed")
+
+
+def _gemini_round(body, last):
     for model in MODELS:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         for attempt in range(3):
@@ -85,10 +99,14 @@ def gemini(prompt, max_tokens=16384):
                 text = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
                 if not text.strip():
                     raise AgentError(f"empty answer from {model} (finishReason={cand.get('finishReason')})")
-                return text, model
+                return text, model, last
             except urllib.error.HTTPError as e:
-                msg = e.read().decode(errors="replace")[:300]
-                last = f"HTTP {e.code} from {model}: {msg}"
+                raw = e.read().decode(errors="replace")
+                try:
+                    msg = json.loads(raw)["error"]["message"]
+                except Exception:
+                    msg = raw
+                last = f"Gemini {model}: HTTP {e.code}, " + " ".join(msg.split())[:160]
                 if e.code == 404:
                     break  # model not available, try next
                 if e.code in (429, 500, 503) and attempt < 2:
@@ -98,12 +116,12 @@ def gemini(prompt, max_tokens=16384):
                     break  # overloaded or out of quota: try next model
                 raise AgentError(last)
             except (urllib.error.URLError, TimeoutError) as e:
-                last = f"network error with {model}: {e}"
+                last = f"Gemini {model}: network error {type(e).__name__}"
                 if attempt < 2:
                     time.sleep(20)
                     continue
                 break
-    raise AgentError(last or "Gemini call failed")
+    return None, None, last
 
 
 def tavily(query, n=6):
@@ -399,13 +417,16 @@ def main():
     for i in range(PER_RUN):
         if not state["topics"]:
             break
+        if time.time() - START > 35 * 60:  # leave time to commit before the 55-min job limit
+            failed.append(f"осталось {PER_RUN - i} статей: не хватило времени запуска (Gemini долго не отвечал)")
+            break
         topic = state["topics"].pop(0)
         try:
             done.append(publish_one(topic, state, first))
             save_state(state)  # keep progress even if a later article fails
         except AgentError as ex:
             state["topics"].append(topic)  # retry this topic later, after the others
-            failed.append(f"«{topic}»: {ex}")
+            failed.append(f"«{topic}»: " + " ".join(str(ex).split())[:220])
         if i < PER_RUN - 1:
             time.sleep(30)  # stay under free-tier per-minute limits
     if not done:
