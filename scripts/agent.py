@@ -440,7 +440,9 @@ def main():
     save_state(state)
 
     nxt = state["topics"][0] if state["topics"] else "—"
-    write(LOGS / f"{TODAY}.md", f"# Лог {TODAY}\n\n" + "\n".join(
+    log = LOGS / f"{TODAY}.md"
+    prev = log.read_text(encoding="utf-8") + "\n---\n\n" if log.exists() else ""  # keep earlier runs of the same day
+    write(log, prev + f"# Лог {TODAY}\n\n" + "\n".join(
         f"## {a['title']}\n- Ссылка: {a['url']}\n- Тема из плана: {a['topic']}\n- Слов: {a['words']}; источников: "
         f"{a['sources']}; модель: {a['model']}\n- Почему эта тема: {a['why'] or '—'}\n- Оговорки: {a['caveats'] or '—'}\n"
         f"- Редактор: {a['editor'] or '—'}\n" for a in done)
