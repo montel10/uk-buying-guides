@@ -53,12 +53,18 @@
       "words": 1051,
       "sources": 3,
       "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "slug": "best-dash-cams-with-rear-cameras-for-uk-drivers-2026-buying-guide",
+      "title": "Best Dash Cams with Rear Cameras for UK Drivers (2026 Buying Guide)",
+      "description": "Compare the best dual dash cams with rear cameras for UK drivers. Learn about 4K resolution, parking power, UK windscreen laws, and real downsides.",
+      "date": "2026-12-04",
+      "words": 1976,
+      "sources": 5,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best heated clothes airers for energy-efficient drying in the UK",
-    "Best dash cams with rear cameras for UK drivers",
-    "Best travel pushchairs that fit in UK overhead lockers",
     "Best dehumidifiers for damp bedrooms in the UK",
     "Best waterproof walking boots for muddy UK trails",
     "Best wireless earbuds for commuting on the London Underground",
@@ -79,7 +85,9 @@
     "Best quiet cordless vacuum cleaners for UK homes",
     "Best electric toothbrushes for sensitive gums available in the UK",
     "Best robot vacuums for homes with pets in the UK",
-    "Best slow cookers for large families in the UK"
+    "Best slow cookers for large families in the UK",
+    "Best heated clothes airers for energy-efficient drying in the UK",
+    "Best travel pushchairs that fit in UK overhead lockers"
   ],
   "history": [
     "2026-12-02: опубликовано «Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)» (1067 слов, 5 источников, gemini-3.5-flash-lite)",
@@ -90,6 +98,8 @@
     "2026-12-03: опубликовано 1 из 3, ошибок: 2",
     "2026-12-03: опубликовано «Best Insulated Water Bottles to Keep Drinks Cold All Day in the UK (2026 Buying Guide)» (2032 слов, 3 источников, gemini-3.5-flash)",
     "2026-12-03: опубликовано «Best Ergonomic Office Chairs for Working from Home in the UK (2026 Buying Guide)» (1051 слов, 3 источников, gemini-3.5-flash-lite)",
-    "2026-12-03: опубликовано 2 из 3, ошибок: 1"
+    "2026-12-03: опубликовано 2 из 3, ошибок: 1",
+    "2026-12-04: опубликовано «Best Dash Cams with Rear Cameras for UK Drivers (2026 Buying Guide)» (1976 слов, 5 источников, gemini-3.5-flash)",
+    "2026-12-04: опубликовано 1 из 3, ошибок: 2"
   ]
 }
