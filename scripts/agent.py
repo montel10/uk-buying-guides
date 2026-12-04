@@ -298,7 +298,11 @@ Output exactly 30 lines, each line just the topic, no numbering, nothing else.""
 def gather_sources(topic):
     """2 Tavily searches -> up to 8 unique real pages, text trimmed to keep Gemini input small."""
     seen, out = set(), []
-    for q in (f"{topic} UK", f"{topic} review pros cons UK"):
+    # long topics often find little; the 3rd query (short product name) runs only when needed
+    core = re.split(r"(?i)\s+(?:for|to|that|without|with|in the uk)\b", re.sub(r"(?i)^best\s+", "", topic))[0]
+    for i, q in enumerate((f"{topic} UK", f"{topic} review pros cons UK", f"best {core} UK review")):
+        if i == 2 and len(out) >= 3:
+            break
         for r in tavily(q):
             if r["url"] not in seen and len(out) < 8:
                 seen.add(r["url"])
@@ -417,12 +421,14 @@ def main():
             raise AgentError("не удалось составить план тем")
 
     done, failed = [], []
-    for i in range(PER_RUN):
-        if not state["topics"]:
+    for i in range(PER_RUN + 2):  # up to 2 spare topics replace ones that fail the honesty checks
+        if len(done) >= PER_RUN or not state["topics"]:
             break
         if time.time() - START > 35 * 60:  # leave time to commit before the 55-min job limit
-            failed.append(f"осталось {PER_RUN - i} статей: не хватило времени запуска (Gemini долго не отвечал)")
+            failed.append(f"осталось {PER_RUN - len(done)} статей: не хватило времени запуска (Gemini долго не отвечал)")
             break
+        if i:
+            time.sleep(30)  # stay under free-tier per-minute limits
         topic = state["topics"].pop(0)
         try:
             done.append(publish_one(topic, state, first))
@@ -430,8 +436,6 @@ def main():
         except AgentError as ex:
             state["topics"].append(topic)  # retry this topic later, after the others
             failed.append(f"«{topic}»: " + " ".join(str(ex).split())[:220])
-        if i < PER_RUN - 1:
-            time.sleep(30)  # stay under free-tier per-minute limits
     if not done:
         raise AgentError("ни одна статья не опубликована. " + " | ".join(failed))
     for a in done:
