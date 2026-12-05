@@ -141,11 +141,28 @@ def tavily(query, n=6):
     return out
 
 
+def split_message(text, limit=3800):
+    """Split on line breaks (our HTML tags never span lines) so each part fits Telegram's 4096-char limit."""
+    parts, cur = [], ""
+    for line in text.split("\n"):
+        line = line[:limit]  # shortcut: an over-long single line is cut, may break its tag; lines are far shorter today
+        if cur and len(cur) + len(line) + 1 > limit:
+            parts.append(cur)
+            cur = ""
+        cur = f"{cur}\n{line}" if cur else line
+    return parts + [cur] if cur else parts
+
+
 def telegram(text):
     if DRY or not (TG_TOKEN and TG_CHAT):
         print("[telegram skipped]\n" + text)
         return
-    data = urllib.parse.urlencode({"chat_id": TG_CHAT, "parse_mode": "HTML", "text": text[:4000],
+    for part in split_message(text):
+        _telegram_send(part)
+
+
+def _telegram_send(text):
+    data = urllib.parse.urlencode({"chat_id": TG_CHAT, "parse_mode": "HTML", "text": text,
                                    "disable_web_page_preview": "true"}).encode()
     req = urllib.request.Request(f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage", data=data)
     try:
