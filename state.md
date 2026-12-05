@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-04
+Обновлено: 2026-12-05
 
-## Опубликовано (7)
+## Опубликовано (10)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -10,11 +10,11 @@
 - 2026-12-03: [Best Insulated Water Bottles to Keep Drinks Cold All Day in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-insulated-water-bottles-to-keep-drinks-cold-all-day-in-the-uk-202.html)
 - 2026-12-03: [Best Ergonomic Office Chairs for Working from Home in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-ergonomic-office-chairs-for-working-from-home-in-the-uk-2026-buyi.html)
 - 2026-12-04: [Best Dash Cams with Rear Cameras for UK Drivers (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-dash-cams-with-rear-cameras-for-uk-drivers-2026-buying-guide.html)
+- 2026-12-05: [Best Dehumidifiers for Damp Bedrooms in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-dehumidifiers-for-damp-bedrooms-in-the-uk-2026-buying-guide.html)
+- 2026-12-05: [Best Waterproof Walking Boots for Muddy UK Trails (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-waterproof-walking-boots-for-muddy-uk-trails-2026-buying-guide.html)
+- 2026-12-05: [Best Wireless Earbuds for Commuting on the London Underground (2026 UK Buying Guide)](https://montel10.github.io/uk-buying-guides/best-wireless-earbuds-for-commuting-on-the-london-underground-2026-uk.html)
 
 ## План тем
-- Best dehumidifiers for damp bedrooms in the UK
-- Best waterproof walking boots for muddy UK trails
-- Best wireless earbuds for commuting on the London Underground
 - Best multi-cookers for batch cooking in the UK
 - Best mattress toppers for back pain available in the UK
 - Best cat water fountains for fussy felines in the UK
@@ -48,3 +48,7 @@
 - 2026-12-03: опубликовано 2 из 3, ошибок: 1
 - 2026-12-04: опубликовано «Best Dash Cams with Rear Cameras for UK Drivers (2026 Buying Guide)» (1976 слов, 5 источников, gemini-3.5-flash)
 - 2026-12-04: опубликовано 1 из 3, ошибок: 2
+- 2026-12-05: опубликовано «Best Dehumidifiers for Damp Bedrooms in the UK (2026 Buying Guide)» (1817 слов, 6 источников, gemini-3.5-flash)
+- 2026-12-05: опубликовано «Best Waterproof Walking Boots for Muddy UK Trails (2026 Buying Guide)» (1713 слов, 7 источников, gemini-3.5-flash)
+- 2026-12-05: опубликовано «Best Wireless Earbuds for Commuting on the London Underground (2026 UK Buying Guide)» (2624 слов, 5 источников, gemini-3.5-flash)
+- 2026-12-05: опубликовано 3 из 3

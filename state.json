@@ -62,12 +62,36 @@
       "words": 1976,
       "sources": 5,
       "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-dehumidifiers-for-damp-bedrooms-in-the-uk-2026-buying-guide",
+      "title": "Best Dehumidifiers for Damp Bedrooms in the UK (2026 Buying Guide)",
+      "description": "Compare the quietest, most efficient dehumidifiers to tackle bedroom damp, mould, and window condensation in UK homes based on real specs and running costs.",
+      "date": "2026-12-05",
+      "words": 1817,
+      "sources": 6,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-waterproof-walking-boots-for-muddy-uk-trails-2026-buying-guide",
+      "title": "Best Waterproof Walking Boots for Muddy UK Trails (2026 Buying Guide)",
+      "description": "Compare the best waterproof walking boots for muddy UK trails, from classic leather to lightweight mids, based on expert reviews and real-world testing.",
+      "date": "2026-12-05",
+      "words": 1713,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-wireless-earbuds-for-commuting-on-the-london-underground-2026-uk",
+      "title": "Best Wireless Earbuds for Commuting on the London Underground (2026 UK Buying Guide)",
+      "description": "Compare the best wireless noise-cancelling earbuds for London Underground commutes. Evaluate active noise cancellation, battery life, and overall fit.",
+      "date": "2026-12-05",
+      "words": 2624,
+      "sources": 5,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best dehumidifiers for damp bedrooms in the UK",
-    "Best waterproof walking boots for muddy UK trails",
-    "Best wireless earbuds for commuting on the London Underground",
     "Best multi-cookers for batch cooking in the UK",
     "Best mattress toppers for back pain available in the UK",
     "Best cat water fountains for fussy felines in the UK",
@@ -100,6 +124,10 @@
     "2026-12-03: опубликовано «Best Ergonomic Office Chairs for Working from Home in the UK (2026 Buying Guide)» (1051 слов, 3 источников, gemini-3.5-flash-lite)",
     "2026-12-03: опубликовано 2 из 3, ошибок: 1",
     "2026-12-04: опубликовано «Best Dash Cams with Rear Cameras for UK Drivers (2026 Buying Guide)» (1976 слов, 5 источников, gemini-3.5-flash)",
-    "2026-12-04: опубликовано 1 из 3, ошибок: 2"
+    "2026-12-04: опубликовано 1 из 3, ошибок: 2",
+    "2026-12-05: опубликовано «Best Dehumidifiers for Damp Bedrooms in the UK (2026 Buying Guide)» (1817 слов, 6 источников, gemini-3.5-flash)",
+    "2026-12-05: опубликовано «Best Waterproof Walking Boots for Muddy UK Trails (2026 Buying Guide)» (1713 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-05: опубликовано «Best Wireless Earbuds for Commuting on the London Underground (2026 UK Buying Guide)» (2624 слов, 5 источников, gemini-3.5-flash)",
+    "2026-12-05: опубликовано 3 из 3"
   ]
 }
