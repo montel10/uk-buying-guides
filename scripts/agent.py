@@ -454,13 +454,13 @@ def main():
         + f"\n## Итог\n- Проблемы: {'; '.join(problems) or '—'}\n- План на завтра: {nxt}\n")
     e = html.escape
     items = "\n".join(f'• <a href="{e(a["url"])}">{e(a["title"])}</a> ({a["words"]} слов, {a["sources"]} ист.)\n'
-                      f'  💡 {e(a["why"] or "—")}\n  ✏️ Редактор: {e(a["editor"] or "—")}' for a in done)
-    caveats = " ".join(a["caveats"] for a in done if a["caveats"] and a["caveats"] != "—")
+                      f'  💡 {e(a["why"] or "—")}\n  ✏️ Редактор: {e(a["editor"] or "—")}\n'
+                      f'  ⚖️ Оговорки: {e(a["caveats"] or "—")}' for a in done)
     telegram(f"""📊 <b>Отчёт за {TODAY}</b>
 📝 Опубликовано {len(done)} из {PER_RUN}:
 {items}
 📚 Всего статей: {len(state['articles'])}
-⚠️ Проблемы и честные оговорки:{''.join(chr(10) + '• ' + e(p) for p in problems + ([caveats] if caveats else [])) or ' —'}
+⚠️ Проблемы:{''.join(chr(10) + '• ' + e(p) for p in problems) or ' —'}
 🎯 План на завтра: {e(nxt)}
 🙋 Нужно одобрение: —
 💷 Доход: агент его не видит, смотри кабинет Amazon Associates.""")
