@@ -89,12 +89,36 @@
       "words": 2624,
       "sources": 5,
       "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-multi-cookers-for-batch-cooking-in-the-uk-2026-buying-guide",
+      "title": "Best Multi-Cookers for Batch Cooking in the UK (2026 Buying Guide)",
+      "description": "Discover the best multi-cookers for batch cooking in the UK. Compare capacities, pressure cooking, slow cooking, and prices to simplify your meal prep.",
+      "date": "2026-12-06",
+      "words": 2473,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-mattress-toppers-for-back-pain-available-in-the-uk-2026-buying-gu",
+      "title": "Best Mattress Toppers for Back Pain Available in the UK (2026 Buying Guide)",
+      "description": "Compare the top mattress toppers for back pain relief in the UK, featuring memory foam, zoned support, and hybrid options to align your spine.",
+      "date": "2026-12-06",
+      "words": 1903,
+      "sources": 4,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-cat-water-fountains-for-fussy-felines-in-the-uk-2026-buying-guide",
+      "title": "Best Cat Water Fountains for Fussy Felines in the UK (2026 Buying Guide)",
+      "description": "Looking for the best cat water fountain in the UK? Compare top-rated ceramic, stainless steel, and cordless models to keep fussy felines hydrated.",
+      "date": "2026-12-06",
+      "words": 2215,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best multi-cookers for batch cooking in the UK",
-    "Best mattress toppers for back pain available in the UK",
-    "Best cat water fountains for fussy felines in the UK",
     "Best LED desk lamps for home offices in the UK",
     "Best hand blenders for making soups in the UK",
     "Best luggage sets for easyjet and ryanair cabin bags",
@@ -128,6 +152,10 @@
     "2026-12-05: опубликовано «Best Dehumidifiers for Damp Bedrooms in the UK (2026 Buying Guide)» (1817 слов, 6 источников, gemini-3.5-flash)",
     "2026-12-05: опубликовано «Best Waterproof Walking Boots for Muddy UK Trails (2026 Buying Guide)» (1713 слов, 7 источников, gemini-3.5-flash)",
     "2026-12-05: опубликовано «Best Wireless Earbuds for Commuting on the London Underground (2026 UK Buying Guide)» (2624 слов, 5 источников, gemini-3.5-flash)",
-    "2026-12-05: опубликовано 3 из 3"
+    "2026-12-05: опубликовано 3 из 3",
+    "2026-12-06: опубликовано «Best Multi-Cookers for Batch Cooking in the UK (2026 Buying Guide)» (2473 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-06: опубликовано «Best Mattress Toppers for Back Pain Available in the UK (2026 Buying Guide)» (1903 слов, 4 источников, gemini-3.5-flash)",
+    "2026-12-06: опубликовано «Best Cat Water Fountains for Fussy Felines in the UK (2026 Buying Guide)» (2215 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-06: опубликовано 3 из 3"
   ]
 }
