@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-06
+Обновлено: 2026-12-07
 
-## Опубликовано (13)
+## Опубликовано (16)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -16,12 +16,11 @@
 - 2026-12-06: [Best Multi-Cookers for Batch Cooking in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-multi-cookers-for-batch-cooking-in-the-uk-2026-buying-guide.html)
 - 2026-12-06: [Best Mattress Toppers for Back Pain Available in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-mattress-toppers-for-back-pain-available-in-the-uk-2026-buying-gu.html)
 - 2026-12-06: [Best Cat Water Fountains for Fussy Felines in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-cat-water-fountains-for-fussy-felines-in-the-uk-2026-buying-guide.html)
+- 2026-12-07: [Best Hand Blenders for Making Soups in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-hand-blenders-for-making-soups-in-the-uk-2026-buying-guide.html)
+- 2026-12-07: [Best Luggage Sets and Cabin Bags for easyJet and Ryanair (2026 UK Buying Guide)](https://montel10.github.io/uk-buying-guides/best-luggage-sets-and-cabin-bags-for-easyjet-and-ryanair-2026-uk-buyin.html)
+- 2026-12-07: [Best Non-Stick Frying Pans for UK Induction Hobs (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-non-stick-frying-pans-for-uk-induction-hobs-2026-buying-guide.html)
 
 ## План тем
-- Best LED desk lamps for home offices in the UK
-- Best hand blenders for making soups in the UK
-- Best luggage sets for easyjet and ryanair cabin bags
-- Best non-stick frying pans that work on UK induction hobs
 - Best dog car harnesses for safe travel in the UK
 - Best security cameras for outdoor home monitoring in the UK
 - Best smart plugs for measuring energy use in the UK
@@ -35,12 +34,9 @@
 - Best slow cookers for large families in the UK
 - Best heated clothes airers for energy-efficient drying in the UK
 - Best travel pushchairs that fit in UK overhead lockers
+- Best LED desk lamps for home offices in the UK
 
 ## Последние запуски
-- 2026-12-03: опубликовано «Best Draught Excluders for Victorian UK Houses» (1189 слов, 6 источников, gemini-3.5-flash-lite)
-- 2026-12-03: опубликовано 1 из 3, ошибок: 2
-- 2026-12-03: опубликовано «Best Insulated Water Bottles to Keep Drinks Cold All Day in the UK (2026 Buying Guide)» (2032 слов, 3 источников, gemini-3.5-flash)
-- 2026-12-03: опубликовано «Best Ergonomic Office Chairs for Working from Home in the UK (2026 Buying Guide)» (1051 слов, 3 источников, gemini-3.5-flash-lite)
 - 2026-12-03: опубликовано 2 из 3, ошибок: 1
 - 2026-12-04: опубликовано «Best Dash Cams with Rear Cameras for UK Drivers (2026 Buying Guide)» (1976 слов, 5 источников, gemini-3.5-flash)
 - 2026-12-04: опубликовано 1 из 3, ошибок: 2
@@ -52,3 +48,7 @@
 - 2026-12-06: опубликовано «Best Mattress Toppers for Back Pain Available in the UK (2026 Buying Guide)» (1903 слов, 4 источников, gemini-3.5-flash)
 - 2026-12-06: опубликовано «Best Cat Water Fountains for Fussy Felines in the UK (2026 Buying Guide)» (2215 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-06: опубликовано 3 из 3
+- 2026-12-07: опубликовано «Best Hand Blenders for Making Soups in the UK (2026 Buying Guide)» (1649 слов, 5 источников, gemini-3.5-flash)
+- 2026-12-07: опубликовано «Best Luggage Sets and Cabin Bags for easyJet and Ryanair (2026 UK Buying Guide)» (2588 слов, 3 источников, gemini-3.5-flash)
+- 2026-12-07: опубликовано «Best Non-Stick Frying Pans for UK Induction Hobs (2026 Buying Guide)» (2029 слов, 6 источников, gemini-3.5-flash)
+- 2026-12-07: опубликовано 3 из 3, ошибок: 1

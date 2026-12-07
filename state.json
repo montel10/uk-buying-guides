@@ -116,13 +116,36 @@
       "words": 2215,
       "sources": 8,
       "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-hand-blenders-for-making-soups-in-the-uk-2026-buying-guide",
+      "title": "Best Hand Blenders for Making Soups in the UK (2026 Buying Guide)",
+      "description": "Compare top stick blenders for making silky soups directly in hot pans. Includes corded and cordless options from Braun, KitchenAid, Cuisinart, and Kenwood.",
+      "date": "2026-12-07",
+      "words": 1649,
+      "sources": 5,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-luggage-sets-and-cabin-bags-for-easyjet-and-ryanair-2026-uk-buyin",
+      "title": "Best Luggage Sets and Cabin Bags for easyJet and Ryanair (2026 UK Buying Guide)",
+      "description": "Compare top cabin bags and suitcases for easyJet and Ryanair. Learn exact allowance dimensions, weight limits, and how to avoid costly gate fees.",
+      "date": "2026-12-07",
+      "words": 2588,
+      "sources": 3,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-non-stick-frying-pans-for-uk-induction-hobs-2026-buying-guide",
+      "title": "Best Non-Stick Frying Pans for UK Induction Hobs (2026 Buying Guide)",
+      "description": "Detailed guide to the best induction-compatible non-stick frying pans in the UK, comparing PTFE, ceramic, and hybrid coatings with full magnetic bases.",
+      "date": "2026-12-07",
+      "words": 2029,
+      "sources": 6,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best LED desk lamps for home offices in the UK",
-    "Best hand blenders for making soups in the UK",
-    "Best luggage sets for easyjet and ryanair cabin bags",
-    "Best non-stick frying pans that work on UK induction hobs",
     "Best dog car harnesses for safe travel in the UK",
     "Best security cameras for outdoor home monitoring in the UK",
     "Best smart plugs for measuring energy use in the UK",
@@ -135,7 +158,8 @@
     "Best robot vacuums for homes with pets in the UK",
     "Best slow cookers for large families in the UK",
     "Best heated clothes airers for energy-efficient drying in the UK",
-    "Best travel pushchairs that fit in UK overhead lockers"
+    "Best travel pushchairs that fit in UK overhead lockers",
+    "Best LED desk lamps for home offices in the UK"
   ],
   "history": [
     "2026-12-02: опубликовано «Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)» (1067 слов, 5 источников, gemini-3.5-flash-lite)",
@@ -156,6 +180,10 @@
     "2026-12-06: опубликовано «Best Multi-Cookers for Batch Cooking in the UK (2026 Buying Guide)» (2473 слов, 8 источников, gemini-3.5-flash)",
     "2026-12-06: опубликовано «Best Mattress Toppers for Back Pain Available in the UK (2026 Buying Guide)» (1903 слов, 4 источников, gemini-3.5-flash)",
     "2026-12-06: опубликовано «Best Cat Water Fountains for Fussy Felines in the UK (2026 Buying Guide)» (2215 слов, 8 источников, gemini-3.5-flash)",
-    "2026-12-06: опубликовано 3 из 3"
+    "2026-12-06: опубликовано 3 из 3",
+    "2026-12-07: опубликовано «Best Hand Blenders for Making Soups in the UK (2026 Buying Guide)» (1649 слов, 5 источников, gemini-3.5-flash)",
+    "2026-12-07: опубликовано «Best Luggage Sets and Cabin Bags for easyJet and Ryanair (2026 UK Buying Guide)» (2588 слов, 3 источников, gemini-3.5-flash)",
+    "2026-12-07: опубликовано «Best Non-Stick Frying Pans for UK Induction Hobs (2026 Buying Guide)» (2029 слов, 6 источников, gemini-3.5-flash)",
+    "2026-12-07: опубликовано 3 из 3, ошибок: 1"
   ]
 }
