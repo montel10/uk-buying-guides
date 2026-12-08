@@ -143,12 +143,36 @@
       "words": 2029,
       "sources": 6,
       "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-dog-car-harnesses-for-safe-travel-in-the-uk-2026-buying-guide",
+      "title": "Best Dog Car Harnesses for Safe Travel in the UK (2026 Buying Guide)",
+      "description": "Discover the safest crash-tested dog car harnesses in the UK for 2026, comparing CPS certification, weight limits, and easy seatbelt fitting.",
+      "date": "2026-12-08",
+      "words": 1898,
+      "sources": 4,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-outdoor-security-cameras-uk-2026-buying-guide-honest-reviews",
+      "title": "Best Outdoor Security Cameras UK 2026: Buying Guide & Honest Reviews",
+      "description": "Compare top outdoor security cameras for UK homes. Read honest pros, cons, power options, and subscription costs before buying.",
+      "date": "2026-12-08",
+      "words": 2248,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-smart-plugs-for-measuring-energy-use-in-the-uk-2026-buying-guide",
+      "title": "Best Smart Plugs for Measuring Energy Use in the UK (2026 Buying Guide)",
+      "description": "Compare the best UK smart plugs with energy monitoring to track appliance power usage, run schedules, and lower electricity bills.",
+      "date": "2026-12-08",
+      "words": 2606,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best dog car harnesses for safe travel in the UK",
-    "Best security cameras for outdoor home monitoring in the UK",
-    "Best smart plugs for measuring energy use in the UK",
     "Best backpack laptop bags for daily commuting in the UK",
     "Best food waste caddies for UK kitchens",
     "Best portable monitors for working on the go in the UK",
@@ -184,6 +208,10 @@
     "2026-12-07: опубликовано «Best Hand Blenders for Making Soups in the UK (2026 Buying Guide)» (1649 слов, 5 источников, gemini-3.5-flash)",
     "2026-12-07: опубликовано «Best Luggage Sets and Cabin Bags for easyJet and Ryanair (2026 UK Buying Guide)» (2588 слов, 3 источников, gemini-3.5-flash)",
     "2026-12-07: опубликовано «Best Non-Stick Frying Pans for UK Induction Hobs (2026 Buying Guide)» (2029 слов, 6 источников, gemini-3.5-flash)",
-    "2026-12-07: опубликовано 3 из 3, ошибок: 1"
+    "2026-12-07: опубликовано 3 из 3, ошибок: 1",
+    "2026-12-08: опубликовано «Best Dog Car Harnesses for Safe Travel in the UK (2026 Buying Guide)» (1898 слов, 4 источников, gemini-3.5-flash)",
+    "2026-12-08: опубликовано «Best Outdoor Security Cameras UK 2026: Buying Guide & Honest Reviews» (2248 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-08: опубликовано «Best Smart Plugs for Measuring Energy Use in the UK (2026 Buying Guide)» (2606 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-08: опубликовано 3 из 3"
   ]
 }
