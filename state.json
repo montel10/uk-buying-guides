@@ -170,12 +170,36 @@
       "words": 2606,
       "sources": 8,
       "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-backpack-laptop-bags-for-daily-commuting-in-the-uk-2026-buying-gu",
+      "title": "Best Backpack Laptop Bags for Daily Commuting in the UK (2026 Buying Guide)",
+      "description": "Honest guide to the best laptop backpacks for UK commuters. Compare top models from Stubble & Co, Mous, Troubadour, and Osprey for tech safety and comfort.",
+      "date": "2026-12-09",
+      "words": 1616,
+      "sources": 3,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-food-waste-caddies-for-uk-kitchens-2026-buying-guide",
+      "title": "Best Food Waste Caddies for UK Kitchens (2026 Buying Guide)",
+      "description": "Find the best food waste caddies for UK kitchens in 2026. Compare countertop and wall-mounted bins from Joseph Joseph, Brabantia, and OXO.",
+      "date": "2026-12-09",
+      "words": 1805,
+      "sources": 4,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-portable-monitors-for-working-on-the-go-in-the-uk-2026-buying-gui",
+      "title": "Best Portable Monitors for Working on the Go in the UK (2026 Buying Guide)",
+      "description": "Compare the top portable monitors for UK remote workers, commuters, and creatives. Real specs, panel quality, USB-C connectivity, pros, and cons.",
+      "date": "2026-12-09",
+      "words": 2566,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best backpack laptop bags for daily commuting in the UK",
-    "Best food waste caddies for UK kitchens",
-    "Best portable monitors for working on the go in the UK",
     "Best blanket hoodies for cold winter evenings in the UK",
     "Best quiet cordless vacuum cleaners for UK homes",
     "Best electric toothbrushes for sensitive gums available in the UK",
@@ -212,6 +236,10 @@
     "2026-12-08: опубликовано «Best Dog Car Harnesses for Safe Travel in the UK (2026 Buying Guide)» (1898 слов, 4 источников, gemini-3.5-flash)",
     "2026-12-08: опубликовано «Best Outdoor Security Cameras UK 2026: Buying Guide & Honest Reviews» (2248 слов, 8 источников, gemini-3.5-flash)",
     "2026-12-08: опубликовано «Best Smart Plugs for Measuring Energy Use in the UK (2026 Buying Guide)» (2606 слов, 8 источников, gemini-3.5-flash)",
-    "2026-12-08: опубликовано 3 из 3"
+    "2026-12-08: опубликовано 3 из 3",
+    "2026-12-09: опубликовано «Best Backpack Laptop Bags for Daily Commuting in the UK (2026 Buying Guide)» (1616 слов, 3 источников, gemini-3.5-flash)",
+    "2026-12-09: опубликовано «Best Food Waste Caddies for UK Kitchens (2026 Buying Guide)» (1805 слов, 4 источников, gemini-3.5-flash)",
+    "2026-12-09: опубликовано «Best Portable Monitors for Working on the Go in the UK (2026 Buying Guide)» (2566 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-09: опубликовано 3 из 3"
   ]
 }

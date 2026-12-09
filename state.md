@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-08
+Обновлено: 2026-12-09
 
-## Опубликовано (19)
+## Опубликовано (22)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -22,11 +22,11 @@
 - 2026-12-08: [Best Dog Car Harnesses for Safe Travel in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-dog-car-harnesses-for-safe-travel-in-the-uk-2026-buying-guide.html)
 - 2026-12-08: [Best Outdoor Security Cameras UK 2026: Buying Guide & Honest Reviews](https://montel10.github.io/uk-buying-guides/best-outdoor-security-cameras-uk-2026-buying-guide-honest-reviews.html)
 - 2026-12-08: [Best Smart Plugs for Measuring Energy Use in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-smart-plugs-for-measuring-energy-use-in-the-uk-2026-buying-guide.html)
+- 2026-12-09: [Best Backpack Laptop Bags for Daily Commuting in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-backpack-laptop-bags-for-daily-commuting-in-the-uk-2026-buying-gu.html)
+- 2026-12-09: [Best Food Waste Caddies for UK Kitchens (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-food-waste-caddies-for-uk-kitchens-2026-buying-guide.html)
+- 2026-12-09: [Best Portable Monitors for Working on the Go in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-portable-monitors-for-working-on-the-go-in-the-uk-2026-buying-gui.html)
 
 ## План тем
-- Best backpack laptop bags for daily commuting in the UK
-- Best food waste caddies for UK kitchens
-- Best portable monitors for working on the go in the UK
 - Best blanket hoodies for cold winter evenings in the UK
 - Best quiet cordless vacuum cleaners for UK homes
 - Best electric toothbrushes for sensitive gums available in the UK
@@ -37,10 +37,6 @@
 - Best LED desk lamps for home offices in the UK
 
 ## Последние запуски
-- 2026-12-05: опубликовано «Best Waterproof Walking Boots for Muddy UK Trails (2026 Buying Guide)» (1713 слов, 7 источников, gemini-3.5-flash)
-- 2026-12-05: опубликовано «Best Wireless Earbuds for Commuting on the London Underground (2026 UK Buying Guide)» (2624 слов, 5 источников, gemini-3.5-flash)
-- 2026-12-05: опубликовано 3 из 3
-- 2026-12-06: опубликовано «Best Multi-Cookers for Batch Cooking in the UK (2026 Buying Guide)» (2473 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-06: опубликовано «Best Mattress Toppers for Back Pain Available in the UK (2026 Buying Guide)» (1903 слов, 4 источников, gemini-3.5-flash)
 - 2026-12-06: опубликовано «Best Cat Water Fountains for Fussy Felines in the UK (2026 Buying Guide)» (2215 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-06: опубликовано 3 из 3
@@ -52,3 +48,7 @@
 - 2026-12-08: опубликовано «Best Outdoor Security Cameras UK 2026: Buying Guide & Honest Reviews» (2248 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-08: опубликовано «Best Smart Plugs for Measuring Energy Use in the UK (2026 Buying Guide)» (2606 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-08: опубликовано 3 из 3
+- 2026-12-09: опубликовано «Best Backpack Laptop Bags for Daily Commuting in the UK (2026 Buying Guide)» (1616 слов, 3 источников, gemini-3.5-flash)
+- 2026-12-09: опубликовано «Best Food Waste Caddies for UK Kitchens (2026 Buying Guide)» (1805 слов, 4 источников, gemini-3.5-flash)
+- 2026-12-09: опубликовано «Best Portable Monitors for Working on the Go in the UK (2026 Buying Guide)» (2566 слов, 7 источников, gemini-3.5-flash)
+- 2026-12-09: опубликовано 3 из 3
