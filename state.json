@@ -215,12 +215,36 @@
       "words": 1270,
       "sources": 7,
       "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "slug": "best-slow-cookers-for-large-families-in-the-uk-2026-buying-guide",
+      "title": "Best Slow Cookers for Large Families in the UK (2026 Buying Guide)",
+      "description": "Honest UK guide to large-capacity slow cookers (6L to 8L). Compare Crock-Pot, Russell Hobbs, Morphy Richards, and Ninja for family batch cooking.",
+      "date": "2026-12-11",
+      "words": 2288,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-heated-clothes-airers-for-energy-efficient-drying-in-the-uk-2026",
+      "title": "Best Heated Clothes Airers for Energy-Efficient Drying in the UK (2026 Buying Guide)",
+      "description": "Compare running costs, wattage, drying times, and features of the best heated clothes airers in the UK to dry laundry efficiently indoors.",
+      "date": "2026-12-11",
+      "words": 2426,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-travel-pushchairs-that-fit-in-uk-overhead-lockers-2026-buying-gui",
+      "title": "Best Travel Pushchairs That Fit in UK Overhead Lockers (2026 Buying Guide)",
+      "description": "Compare the best cabin-approved travel pushchairs for UK families. Check folded dimensions, weight, airline suitability, and real pros and cons.",
+      "date": "2026-12-11",
+      "words": 2355,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best slow cookers for large families in the UK",
-    "Best heated clothes airers for energy-efficient drying in the UK",
-    "Best travel pushchairs that fit in UK overhead lockers",
     "Best LED desk lamps for home offices in the UK",
     "Best quiet cordless vacuum cleaners for UK homes",
     "Best electric toothbrushes for sensitive gums available in the UK"
@@ -259,6 +283,10 @@
     "2026-12-09: опубликовано 3 из 3",
     "2026-12-10: опубликовано «Best Blanket Hoodies for Cold Winter Evenings in the UK (2026 Buying Guide)» (1201 слов, 7 источников, gemini-3.5-flash-lite)",
     "2026-12-10: опубликовано «Best Robot Vacuums for Homes with Pets in the UK (2026 Buying Guide)» (1270 слов, 7 источников, gemini-3.5-flash-lite)",
-    "2026-12-10: опубликовано 2 из 3, ошибок: 3"
+    "2026-12-10: опубликовано 2 из 3, ошибок: 3",
+    "2026-12-11: опубликовано «Best Slow Cookers for Large Families in the UK (2026 Buying Guide)» (2288 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-11: опубликовано «Best Heated Clothes Airers for Energy-Efficient Drying in the UK (2026 Buying Guide)» (2426 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-11: опубликовано «Best Travel Pushchairs That Fit in UK Overhead Lockers (2026 Buying Guide)» (2355 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-11: опубликовано 3 из 3"
   ]
 }
