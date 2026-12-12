@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-11
+Обновлено: 2026-12-12
 
-## Опубликовано (27)
+## Опубликовано (30)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -30,17 +30,43 @@
 - 2026-12-11: [Best Slow Cookers for Large Families in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-slow-cookers-for-large-families-in-the-uk-2026-buying-guide.html)
 - 2026-12-11: [Best Heated Clothes Airers for Energy-Efficient Drying in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-heated-clothes-airers-for-energy-efficient-drying-in-the-uk-2026.html)
 - 2026-12-11: [Best Travel Pushchairs That Fit in UK Overhead Lockers (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-travel-pushchairs-that-fit-in-uk-overhead-lockers-2026-buying-gui.html)
+- 2026-12-12: [Best LED Desk Lamps for UK Home Offices (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-led-desk-lamps-for-uk-home-offices-2026-buying-guide.html)
+- 2026-12-12: [Best Quiet Cordless Vacuum Cleaners for UK Homes (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-quiet-cordless-vacuum-cleaners-for-uk-homes-2026-buying-guide.html)
+- 2026-12-12: [Best Electric Toothbrushes for Sensitive Gums Available in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-electric-toothbrushes-for-sensitive-gums-available-in-the-uk-2026.html)
 
 ## План тем
-- Best LED desk lamps for home offices in the UK
-- Best quiet cordless vacuum cleaners for UK homes
-- Best electric toothbrushes for sensitive gums available in the UK
+- Best Milk Frothers for Home Coffee in the UK (2026 Buying Guide)
+- Best Stand Mixers for Home Bakers in the UK (2026 Buying Guide)
+- Best Cordless Stick Vacuums for Small UK Flats (2026 Buying Guide)
+- Best Electric Kettles for Hard Water Areas in the UK (2026 Buying Guide)
+- Best Microwave Ovens for Small Kitchen Counters in the UK (2026 Buying Guide)
+- Best Automatic Cat Feeders for Busy Owners in the UK (2026 Buying Guide)
+- Best Orthopaedic Dog Beds for Older Dogs in the UK (2026 Buying Guide)
+- Best Dog Grooming Clippers for Thick Coats in the UK (2026 Buying Guide)
+- Best Scratching Posts for Indoor Cats in the UK (2026 Buying Guide)
+- Best Vertical Ergonomic Mice for Wrist Support in the UK (2026 Buying Guide)
+- Best USB-C Hubs for Laptops in the UK (2026 Buying Guide)
+- Best Cable Management Boxes for Home Desks in the UK (2026 Buying Guide)
+- Best Dual Monitor Arms for WFH Setups in the UK (2026 Buying Guide)
+- Best Compact Power Banks for Travel in the UK (2026 Buying Guide)
+- Best Cordless Drills for Everyday DIY in the UK (2026 Buying Guide)
+- Best Picture Hanging Strips and Kits for Rented UK Homes (2026 Buying Guide)
+- Best Screwdriver Sets for Home Maintenance in the UK (2026 Buying Guide)
+- Best Video Baby Monitors with Long Range in the UK (2026 Buying Guide)
+- Best High Chairs for Small UK Dining Spaces (2026 Buying Guide)
+- Best White Noise Machines for Baby Sleep in the UK (2026 Buying Guide)
+- Best Nappy Bins for Odour Control in the UK (2026 Buying Guide)
+- Best Retractable Garden Hoses for Small UK Gardens (2026 Buying Guide)
+- Best Solar Garden Lights for UK Winters (2026 Buying Guide)
+- Best Rotary Clothes Lines for Small Gardens in the UK (2026 Buying Guide)
+- Best Pressure Washers for Patios and Driveways in the UK (2026 Buying Guide)
+- Best Camping Chairs for Lightweight Travel in the UK (2026 Buying Guide)
+- Best Blackout Blinds for Nursery Bedrooms in the UK (2026 Buying Guide)
+- Best Electric Blankets with Dual Controls in the UK (2026 Buying Guide)
+- Best Thermal Curtains for Energy Efficiency in the UK (2026 Buying Guide)
+- Best Digital Kitchen Scales for Precise Baking in the UK (2026 Buying Guide)
 
 ## Последние запуски
-- 2026-12-08: опубликовано «Best Dog Car Harnesses for Safe Travel in the UK (2026 Buying Guide)» (1898 слов, 4 источников, gemini-3.5-flash)
-- 2026-12-08: опубликовано «Best Outdoor Security Cameras UK 2026: Buying Guide & Honest Reviews» (2248 слов, 8 источников, gemini-3.5-flash)
-- 2026-12-08: опубликовано «Best Smart Plugs for Measuring Energy Use in the UK (2026 Buying Guide)» (2606 слов, 8 источников, gemini-3.5-flash)
-- 2026-12-08: опубликовано 3 из 3
 - 2026-12-09: опубликовано «Best Backpack Laptop Bags for Daily Commuting in the UK (2026 Buying Guide)» (1616 слов, 3 источников, gemini-3.5-flash)
 - 2026-12-09: опубликовано «Best Food Waste Caddies for UK Kitchens (2026 Buying Guide)» (1805 слов, 4 источников, gemini-3.5-flash)
 - 2026-12-09: опубликовано «Best Portable Monitors for Working on the Go in the UK (2026 Buying Guide)» (2566 слов, 7 источников, gemini-3.5-flash)
@@ -52,3 +78,7 @@
 - 2026-12-11: опубликовано «Best Heated Clothes Airers for Energy-Efficient Drying in the UK (2026 Buying Guide)» (2426 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-11: опубликовано «Best Travel Pushchairs That Fit in UK Overhead Lockers (2026 Buying Guide)» (2355 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-11: опубликовано 3 из 3
+- 2026-12-12: опубликовано «Best LED Desk Lamps for UK Home Offices (2026 Buying Guide)» (2169 слов, 7 источников, gemini-3.5-flash)
+- 2026-12-12: опубликовано «Best Quiet Cordless Vacuum Cleaners for UK Homes (2026 Buying Guide)» (2077 слов, 8 источников, gemini-3.5-flash)
+- 2026-12-12: опубликовано «Best Electric Toothbrushes for Sensitive Gums Available in the UK (2026 Buying Guide)» (2681 слов, 8 источников, gemini-3.5-flash)
+- 2026-12-12: опубликовано 3 из 3
