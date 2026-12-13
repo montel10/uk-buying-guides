@@ -269,12 +269,36 @@
       "words": 2681,
       "sources": 8,
       "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-milk-frothers-for-home-coffee-in-the-uk-2026-buying-guide",
+      "title": "Best Milk Frothers for Home Coffee in the UK (2026 Buying Guide)",
+      "description": "Discover the best milk frothers available in the UK for 2026. Compare electric jugs, handheld wands, and induction models by price, speed, and foam quality.",
+      "date": "2026-12-13",
+      "words": 2303,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-stand-mixers-for-home-bakers-in-the-uk-2026-buying-guide",
+      "title": "Best Stand Mixers for Home Bakers in the UK (2026 Buying Guide)",
+      "description": "Compare top stand mixers in the UK for 2026. Detailed reviews of KitchenAid, Kenwood, Ankarsrum, and Bosch for cakes, bread dough, and everyday baking.",
+      "date": "2026-12-13",
+      "words": 2055,
+      "sources": 6,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-cordless-stick-vacuums-for-small-uk-flats-2026-buying-guide",
+      "title": "Best Cordless Stick Vacuums for Small UK Flats (2026 Buying Guide)",
+      "description": "Discover the best cordless stick vacuums for small UK flats in 2026. Compare lightweight designs, storage options, battery life, and prices.",
+      "date": "2026-12-13",
+      "words": 2456,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best Milk Frothers for Home Coffee in the UK (2026 Buying Guide)",
-    "Best Stand Mixers for Home Bakers in the UK (2026 Buying Guide)",
-    "Best Cordless Stick Vacuums for Small UK Flats (2026 Buying Guide)",
     "Best Electric Kettles for Hard Water Areas in the UK (2026 Buying Guide)",
     "Best Microwave Ovens for Small Kitchen Counters in the UK (2026 Buying Guide)",
     "Best Automatic Cat Feeders for Busy Owners in the UK (2026 Buying Guide)",
@@ -345,6 +369,10 @@
     "2026-12-12: опубликовано «Best LED Desk Lamps for UK Home Offices (2026 Buying Guide)» (2169 слов, 7 источников, gemini-3.5-flash)",
     "2026-12-12: опубликовано «Best Quiet Cordless Vacuum Cleaners for UK Homes (2026 Buying Guide)» (2077 слов, 8 источников, gemini-3.5-flash)",
     "2026-12-12: опубликовано «Best Electric Toothbrushes for Sensitive Gums Available in the UK (2026 Buying Guide)» (2681 слов, 8 источников, gemini-3.5-flash)",
-    "2026-12-12: опубликовано 3 из 3"
+    "2026-12-12: опубликовано 3 из 3",
+    "2026-12-13: опубликовано «Best Milk Frothers for Home Coffee in the UK (2026 Buying Guide)» (2303 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-13: опубликовано «Best Stand Mixers for Home Bakers in the UK (2026 Buying Guide)» (2055 слов, 6 источников, gemini-3.5-flash)",
+    "2026-12-13: опубликовано «Best Cordless Stick Vacuums for Small UK Flats (2026 Buying Guide)» (2456 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-13: опубликовано 3 из 3"
   ]
 }

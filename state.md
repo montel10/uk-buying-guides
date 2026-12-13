@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-12
+Обновлено: 2026-12-13
 
-## Опубликовано (30)
+## Опубликовано (33)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -33,11 +33,11 @@
 - 2026-12-12: [Best LED Desk Lamps for UK Home Offices (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-led-desk-lamps-for-uk-home-offices-2026-buying-guide.html)
 - 2026-12-12: [Best Quiet Cordless Vacuum Cleaners for UK Homes (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-quiet-cordless-vacuum-cleaners-for-uk-homes-2026-buying-guide.html)
 - 2026-12-12: [Best Electric Toothbrushes for Sensitive Gums Available in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-electric-toothbrushes-for-sensitive-gums-available-in-the-uk-2026.html)
+- 2026-12-13: [Best Milk Frothers for Home Coffee in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-milk-frothers-for-home-coffee-in-the-uk-2026-buying-guide.html)
+- 2026-12-13: [Best Stand Mixers for Home Bakers in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-stand-mixers-for-home-bakers-in-the-uk-2026-buying-guide.html)
+- 2026-12-13: [Best Cordless Stick Vacuums for Small UK Flats (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-cordless-stick-vacuums-for-small-uk-flats-2026-buying-guide.html)
 
 ## План тем
-- Best Milk Frothers for Home Coffee in the UK (2026 Buying Guide)
-- Best Stand Mixers for Home Bakers in the UK (2026 Buying Guide)
-- Best Cordless Stick Vacuums for Small UK Flats (2026 Buying Guide)
 - Best Electric Kettles for Hard Water Areas in the UK (2026 Buying Guide)
 - Best Microwave Ovens for Small Kitchen Counters in the UK (2026 Buying Guide)
 - Best Automatic Cat Feeders for Busy Owners in the UK (2026 Buying Guide)
@@ -67,10 +67,6 @@
 - Best Digital Kitchen Scales for Precise Baking in the UK (2026 Buying Guide)
 
 ## Последние запуски
-- 2026-12-09: опубликовано «Best Backpack Laptop Bags for Daily Commuting in the UK (2026 Buying Guide)» (1616 слов, 3 источников, gemini-3.5-flash)
-- 2026-12-09: опубликовано «Best Food Waste Caddies for UK Kitchens (2026 Buying Guide)» (1805 слов, 4 источников, gemini-3.5-flash)
-- 2026-12-09: опубликовано «Best Portable Monitors for Working on the Go in the UK (2026 Buying Guide)» (2566 слов, 7 источников, gemini-3.5-flash)
-- 2026-12-09: опубликовано 3 из 3
 - 2026-12-10: опубликовано «Best Blanket Hoodies for Cold Winter Evenings in the UK (2026 Buying Guide)» (1201 слов, 7 источников, gemini-3.5-flash-lite)
 - 2026-12-10: опубликовано «Best Robot Vacuums for Homes with Pets in the UK (2026 Buying Guide)» (1270 слов, 7 источников, gemini-3.5-flash-lite)
 - 2026-12-10: опубликовано 2 из 3, ошибок: 3
@@ -82,3 +78,7 @@
 - 2026-12-12: опубликовано «Best Quiet Cordless Vacuum Cleaners for UK Homes (2026 Buying Guide)» (2077 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-12: опубликовано «Best Electric Toothbrushes for Sensitive Gums Available in the UK (2026 Buying Guide)» (2681 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-12: опубликовано 3 из 3
+- 2026-12-13: опубликовано «Best Milk Frothers for Home Coffee in the UK (2026 Buying Guide)» (2303 слов, 7 источников, gemini-3.5-flash)
+- 2026-12-13: опубликовано «Best Stand Mixers for Home Bakers in the UK (2026 Buying Guide)» (2055 слов, 6 источников, gemini-3.5-flash)
+- 2026-12-13: опубликовано «Best Cordless Stick Vacuums for Small UK Flats (2026 Buying Guide)» (2456 слов, 8 источников, gemini-3.5-flash)
+- 2026-12-13: опубликовано 3 из 3
