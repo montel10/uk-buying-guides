@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-13
+Обновлено: 2026-12-14
 
-## Опубликовано (33)
+## Опубликовано (36)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -36,11 +36,11 @@
 - 2026-12-13: [Best Milk Frothers for Home Coffee in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-milk-frothers-for-home-coffee-in-the-uk-2026-buying-guide.html)
 - 2026-12-13: [Best Stand Mixers for Home Bakers in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-stand-mixers-for-home-bakers-in-the-uk-2026-buying-guide.html)
 - 2026-12-13: [Best Cordless Stick Vacuums for Small UK Flats (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-cordless-stick-vacuums-for-small-uk-flats-2026-buying-guide.html)
+- 2026-12-14: [Best Electric Kettles for Hard Water Areas in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-electric-kettles-for-hard-water-areas-in-the-uk-2026-buying-guide.html)
+- 2026-12-14: [Best Microwave Ovens for Small Kitchen Counters in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-microwave-ovens-for-small-kitchen-counters-in-the-uk-2026-buying.html)
+- 2026-12-14: [Best Automatic Cat Feeders for Busy Owners in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-automatic-cat-feeders-for-busy-owners-in-the-uk-2026-buying-guide.html)
 
 ## План тем
-- Best Electric Kettles for Hard Water Areas in the UK (2026 Buying Guide)
-- Best Microwave Ovens for Small Kitchen Counters in the UK (2026 Buying Guide)
-- Best Automatic Cat Feeders for Busy Owners in the UK (2026 Buying Guide)
 - Best Orthopaedic Dog Beds for Older Dogs in the UK (2026 Buying Guide)
 - Best Dog Grooming Clippers for Thick Coats in the UK (2026 Buying Guide)
 - Best Scratching Posts for Indoor Cats in the UK (2026 Buying Guide)
@@ -67,10 +67,6 @@
 - Best Digital Kitchen Scales for Precise Baking in the UK (2026 Buying Guide)
 
 ## Последние запуски
-- 2026-12-10: опубликовано «Best Blanket Hoodies for Cold Winter Evenings in the UK (2026 Buying Guide)» (1201 слов, 7 источников, gemini-3.5-flash-lite)
-- 2026-12-10: опубликовано «Best Robot Vacuums for Homes with Pets in the UK (2026 Buying Guide)» (1270 слов, 7 источников, gemini-3.5-flash-lite)
-- 2026-12-10: опубликовано 2 из 3, ошибок: 3
-- 2026-12-11: опубликовано «Best Slow Cookers for Large Families in the UK (2026 Buying Guide)» (2288 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-11: опубликовано «Best Heated Clothes Airers for Energy-Efficient Drying in the UK (2026 Buying Guide)» (2426 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-11: опубликовано «Best Travel Pushchairs That Fit in UK Overhead Lockers (2026 Buying Guide)» (2355 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-11: опубликовано 3 из 3
@@ -82,3 +78,7 @@
 - 2026-12-13: опубликовано «Best Stand Mixers for Home Bakers in the UK (2026 Buying Guide)» (2055 слов, 6 источников, gemini-3.5-flash)
 - 2026-12-13: опубликовано «Best Cordless Stick Vacuums for Small UK Flats (2026 Buying Guide)» (2456 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-13: опубликовано 3 из 3
+- 2026-12-14: опубликовано «Best Electric Kettles for Hard Water Areas in the UK (2026 Buying Guide)» (2917 слов, 7 источников, gemini-flash-latest)
+- 2026-12-14: опубликовано «Best Microwave Ovens for Small Kitchen Counters in the UK (2026 Buying Guide)» (2542 слов, 8 источников, gemini-flash-latest)
+- 2026-12-14: опубликовано «Best Automatic Cat Feeders for Busy Owners in the UK (2026 Buying Guide)» (1914 слов, 4 источников, gemini-3.5-flash)
+- 2026-12-14: опубликовано 3 из 3
