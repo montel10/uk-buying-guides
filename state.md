@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-14
+Обновлено: 2026-12-16
 
-## Опубликовано (36)
+## Опубликовано (39)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -39,11 +39,11 @@
 - 2026-12-14: [Best Electric Kettles for Hard Water Areas in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-electric-kettles-for-hard-water-areas-in-the-uk-2026-buying-guide.html)
 - 2026-12-14: [Best Microwave Ovens for Small Kitchen Counters in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-microwave-ovens-for-small-kitchen-counters-in-the-uk-2026-buying.html)
 - 2026-12-14: [Best Automatic Cat Feeders for Busy Owners in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-automatic-cat-feeders-for-busy-owners-in-the-uk-2026-buying-guide.html)
+- 2026-12-16: [Best Orthopaedic Dog Beds for Older Dogs in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-orthopaedic-dog-beds-for-older-dogs-in-the-uk-2026-buying-guide.html)
+- 2026-12-16: [Best Dog Grooming Clippers for Thick Coats in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-dog-grooming-clippers-for-thick-coats-in-the-uk-2026-buying-guide.html)
+- 2026-12-16: [Best Scratching Posts for Indoor Cats in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-scratching-posts-for-indoor-cats-in-the-uk-2026-buying-guide.html)
 
 ## План тем
-- Best Orthopaedic Dog Beds for Older Dogs in the UK (2026 Buying Guide)
-- Best Dog Grooming Clippers for Thick Coats in the UK (2026 Buying Guide)
-- Best Scratching Posts for Indoor Cats in the UK (2026 Buying Guide)
 - Best Vertical Ergonomic Mice for Wrist Support in the UK (2026 Buying Guide)
 - Best USB-C Hubs for Laptops in the UK (2026 Buying Guide)
 - Best Cable Management Boxes for Home Desks in the UK (2026 Buying Guide)
@@ -67,10 +67,6 @@
 - Best Digital Kitchen Scales for Precise Baking in the UK (2026 Buying Guide)
 
 ## Последние запуски
-- 2026-12-11: опубликовано «Best Heated Clothes Airers for Energy-Efficient Drying in the UK (2026 Buying Guide)» (2426 слов, 7 источников, gemini-3.5-flash)
-- 2026-12-11: опубликовано «Best Travel Pushchairs That Fit in UK Overhead Lockers (2026 Buying Guide)» (2355 слов, 7 источников, gemini-3.5-flash)
-- 2026-12-11: опубликовано 3 из 3
-- 2026-12-12: опубликовано «Best LED Desk Lamps for UK Home Offices (2026 Buying Guide)» (2169 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-12: опубликовано «Best Quiet Cordless Vacuum Cleaners for UK Homes (2026 Buying Guide)» (2077 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-12: опубликовано «Best Electric Toothbrushes for Sensitive Gums Available in the UK (2026 Buying Guide)» (2681 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-12: опубликовано 3 из 3
@@ -82,3 +78,7 @@
 - 2026-12-14: опубликовано «Best Microwave Ovens for Small Kitchen Counters in the UK (2026 Buying Guide)» (2542 слов, 8 источников, gemini-flash-latest)
 - 2026-12-14: опубликовано «Best Automatic Cat Feeders for Busy Owners in the UK (2026 Buying Guide)» (1914 слов, 4 источников, gemini-3.5-flash)
 - 2026-12-14: опубликовано 3 из 3
+- 2026-12-16: опубликовано «Best Orthopaedic Dog Beds for Older Dogs in the UK (2026 Buying Guide)» (2262 слов, 8 источников, gemini-3.5-flash)
+- 2026-12-16: опубликовано «Best Dog Grooming Clippers for Thick Coats in the UK (2026 Buying Guide)» (2476 слов, 8 источников, gemini-3.5-flash)
+- 2026-12-16: опубликовано «Best Scratching Posts for Indoor Cats in the UK (2026 Buying Guide)» (2141 слов, 8 источников, gemini-3.5-flash)
+- 2026-12-16: опубликовано 3 из 3
