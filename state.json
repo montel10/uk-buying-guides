@@ -350,12 +350,36 @@
       "words": 2141,
       "sources": 8,
       "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-vertical-ergonomic-mice-for-wrist-support-in-the-uk-2026-buying-g",
+      "title": "Best Vertical Ergonomic Mice for Wrist Support in the UK (2026 Buying Guide)",
+      "description": "Compare top vertical ergonomic mice in the UK for wrist pain and posture support, covering options for small, medium, and large hands across budgets.",
+      "date": "2026-12-17",
+      "words": 2061,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-usb-c-hubs-for-laptops-in-the-uk-2026-buying-guide",
+      "title": "Best USB-C Hubs for Laptops in the UK (2026 Buying Guide)",
+      "description": "Compare top USB-C hubs and Thunderbolt docks for UK laptops. Honest advice on ports, Power Delivery, display speeds, and real-world downsides.",
+      "date": "2026-12-17",
+      "words": 2350,
+      "sources": 6,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-cable-management-boxes-for-home-desks-in-the-uk-2026-buying-guide",
+      "title": "Best Cable Management Boxes for Home Desks in the UK (2026 Buying Guide)",
+      "description": "Compare top cable management boxes and under-desk trays for UK home offices in 2026. Find the right fit for your UK power strips and desk size.",
+      "date": "2026-12-17",
+      "words": 2257,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best Vertical Ergonomic Mice for Wrist Support in the UK (2026 Buying Guide)",
-    "Best USB-C Hubs for Laptops in the UK (2026 Buying Guide)",
-    "Best Cable Management Boxes for Home Desks in the UK (2026 Buying Guide)",
     "Best Dual Monitor Arms for WFH Setups in the UK (2026 Buying Guide)",
     "Best Compact Power Banks for Travel in the UK (2026 Buying Guide)",
     "Best Cordless Drills for Everyday DIY in the UK (2026 Buying Guide)",
@@ -429,6 +453,10 @@
     "2026-12-16: опубликовано «Best Orthopaedic Dog Beds for Older Dogs in the UK (2026 Buying Guide)» (2262 слов, 8 источников, gemini-3.5-flash)",
     "2026-12-16: опубликовано «Best Dog Grooming Clippers for Thick Coats in the UK (2026 Buying Guide)» (2476 слов, 8 источников, gemini-3.5-flash)",
     "2026-12-16: опубликовано «Best Scratching Posts for Indoor Cats in the UK (2026 Buying Guide)» (2141 слов, 8 источников, gemini-3.5-flash)",
-    "2026-12-16: опубликовано 3 из 3"
+    "2026-12-16: опубликовано 3 из 3",
+    "2026-12-17: опубликовано «Best Vertical Ergonomic Mice for Wrist Support in the UK (2026 Buying Guide)» (2061 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-17: опубликовано «Best USB-C Hubs for Laptops in the UK (2026 Buying Guide)» (2350 слов, 6 источников, gemini-3.5-flash)",
+    "2026-12-17: опубликовано «Best Cable Management Boxes for Home Desks in the UK (2026 Buying Guide)» (2257 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-17: опубликовано 3 из 3"
   ]
 }

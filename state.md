@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-16
+Обновлено: 2026-12-17
 
-## Опубликовано (39)
+## Опубликовано (42)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -42,11 +42,11 @@
 - 2026-12-16: [Best Orthopaedic Dog Beds for Older Dogs in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-orthopaedic-dog-beds-for-older-dogs-in-the-uk-2026-buying-guide.html)
 - 2026-12-16: [Best Dog Grooming Clippers for Thick Coats in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-dog-grooming-clippers-for-thick-coats-in-the-uk-2026-buying-guide.html)
 - 2026-12-16: [Best Scratching Posts for Indoor Cats in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-scratching-posts-for-indoor-cats-in-the-uk-2026-buying-guide.html)
+- 2026-12-17: [Best Vertical Ergonomic Mice for Wrist Support in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-vertical-ergonomic-mice-for-wrist-support-in-the-uk-2026-buying-g.html)
+- 2026-12-17: [Best USB-C Hubs for Laptops in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-usb-c-hubs-for-laptops-in-the-uk-2026-buying-guide.html)
+- 2026-12-17: [Best Cable Management Boxes for Home Desks in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-cable-management-boxes-for-home-desks-in-the-uk-2026-buying-guide.html)
 
 ## План тем
-- Best Vertical Ergonomic Mice for Wrist Support in the UK (2026 Buying Guide)
-- Best USB-C Hubs for Laptops in the UK (2026 Buying Guide)
-- Best Cable Management Boxes for Home Desks in the UK (2026 Buying Guide)
 - Best Dual Monitor Arms for WFH Setups in the UK (2026 Buying Guide)
 - Best Compact Power Banks for Travel in the UK (2026 Buying Guide)
 - Best Cordless Drills for Everyday DIY in the UK (2026 Buying Guide)
@@ -67,10 +67,6 @@
 - Best Digital Kitchen Scales for Precise Baking in the UK (2026 Buying Guide)
 
 ## Последние запуски
-- 2026-12-12: опубликовано «Best Quiet Cordless Vacuum Cleaners for UK Homes (2026 Buying Guide)» (2077 слов, 8 источников, gemini-3.5-flash)
-- 2026-12-12: опубликовано «Best Electric Toothbrushes for Sensitive Gums Available in the UK (2026 Buying Guide)» (2681 слов, 8 источников, gemini-3.5-flash)
-- 2026-12-12: опубликовано 3 из 3
-- 2026-12-13: опубликовано «Best Milk Frothers for Home Coffee in the UK (2026 Buying Guide)» (2303 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-13: опубликовано «Best Stand Mixers for Home Bakers in the UK (2026 Buying Guide)» (2055 слов, 6 источников, gemini-3.5-flash)
 - 2026-12-13: опубликовано «Best Cordless Stick Vacuums for Small UK Flats (2026 Buying Guide)» (2456 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-13: опубликовано 3 из 3
@@ -82,3 +78,7 @@
 - 2026-12-16: опубликовано «Best Dog Grooming Clippers for Thick Coats in the UK (2026 Buying Guide)» (2476 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-16: опубликовано «Best Scratching Posts for Indoor Cats in the UK (2026 Buying Guide)» (2141 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-16: опубликовано 3 из 3
+- 2026-12-17: опубликовано «Best Vertical Ergonomic Mice for Wrist Support in the UK (2026 Buying Guide)» (2061 слов, 8 источников, gemini-3.5-flash)
+- 2026-12-17: опубликовано «Best USB-C Hubs for Laptops in the UK (2026 Buying Guide)» (2350 слов, 6 источников, gemini-3.5-flash)
+- 2026-12-17: опубликовано «Best Cable Management Boxes for Home Desks in the UK (2026 Buying Guide)» (2257 слов, 7 источников, gemini-3.5-flash)
+- 2026-12-17: опубликовано 3 из 3
