@@ -404,13 +404,36 @@
       "words": 2644,
       "sources": 7,
       "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-screwdriver-sets-for-home-maintenance-in-the-uk-2026-buying-guide",
+      "title": "Best Screwdriver Sets for Home Maintenance in the UK (2026 Buying Guide)",
+      "description": "A guide to choosing screwdriver sets for UK home repairs, flat-pack furniture, and electronics. Compare fixed-shaft, ratcheting, precision, and cordless options",
+      "date": "2026-12-19",
+      "words": 2598,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-video-baby-monitors-with-long-range-in-the-uk-2026-buying-guide",
+      "title": "Best Video Baby Monitors with Long Range in the UK (2026 Buying Guide)",
+      "description": "Compare the best long-range video baby monitors for UK homes in 2026. Honest reviews of non-Wi-Fi and dual-mode monitors for brick walls and large houses.",
+      "date": "2026-12-19",
+      "words": 2372,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-white-noise-machines-for-baby-sleep-in-the-uk-2026-buying-guide",
+      "title": "Best White Noise Machines for Baby Sleep in the UK (2026 Buying Guide)",
+      "description": "Discover the best white noise machines for baby sleep in the UK. Compare volume safety, sound options, portability, and value for money.",
+      "date": "2026-12-19",
+      "words": 2009,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best Screwdriver Sets for Home Maintenance in the UK (2026 Buying Guide)",
-    "Best Video Baby Monitors with Long Range in the UK (2026 Buying Guide)",
-    "Best High Chairs for Small UK Dining Spaces (2026 Buying Guide)",
-    "Best White Noise Machines for Baby Sleep in the UK (2026 Buying Guide)",
     "Best Nappy Bins for Odour Control in the UK (2026 Buying Guide)",
     "Best Retractable Garden Hoses for Small UK Gardens (2026 Buying Guide)",
     "Best Solar Garden Lights for UK Winters (2026 Buying Guide)",
@@ -421,7 +444,8 @@
     "Best Electric Blankets with Dual Controls in the UK (2026 Buying Guide)",
     "Best Thermal Curtains for Energy Efficiency in the UK (2026 Buying Guide)",
     "Best Digital Kitchen Scales for Precise Baking in the UK (2026 Buying Guide)",
-    "Best Cordless Drills for Everyday DIY in the UK (2026 Buying Guide)"
+    "Best Cordless Drills for Everyday DIY in the UK (2026 Buying Guide)",
+    "Best High Chairs for Small UK Dining Spaces (2026 Buying Guide)"
   ],
   "history": [
     "2026-12-02: опубликовано «Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)» (1067 слов, 5 источников, gemini-3.5-flash-lite)",
@@ -485,6 +509,10 @@
     "2026-12-18: опубликовано «Best Dual Monitor Arms for WFH Setups in the UK (2026 Buying Guide)» (2114 слов, 8 источников, gemini-3.5-flash)",
     "2026-12-18: опубликовано «Best Compact Power Banks for Travel in the UK (2026 Buying Guide)» (2243 слов, 8 источников, gemini-3.5-flash)",
     "2026-12-18: опубликовано «Best Picture Hanging Strips and Kits for Rented UK Homes (2026 Buying Guide)» (2644 слов, 7 источников, gemini-3.5-flash)",
-    "2026-12-18: опубликовано 3 из 3, ошибок: 1"
+    "2026-12-18: опубликовано 3 из 3, ошибок: 1",
+    "2026-12-19: опубликовано «Best Screwdriver Sets for Home Maintenance in the UK (2026 Buying Guide)» (2598 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-19: опубликовано «Best Video Baby Monitors with Long Range in the UK (2026 Buying Guide)» (2372 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-19: опубликовано «Best White Noise Machines for Baby Sleep in the UK (2026 Buying Guide)» (2009 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-19: опубликовано 3 из 3, ошибок: 1"
   ]
 }
