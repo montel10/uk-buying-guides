@@ -431,12 +431,36 @@
       "words": 2009,
       "sources": 8,
       "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-nappy-bins-for-odour-control-in-the-uk-2026-buying-guide",
+      "title": "Best Nappy Bins for Odour Control in the UK (2026 Buying Guide)",
+      "description": "Discover the best nappy bins for UK homes in 2026. Compare cassette-free models, twist systems, steel bins, and budget options for stink-free nurseries.",
+      "date": "2026-12-20",
+      "words": 2259,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-retractable-garden-hoses-for-small-uk-gardens-2026-buying-guide",
+      "title": "Best Retractable Garden Hoses for Small UK Gardens (2026 Buying Guide)",
+      "description": "Guide to the best wall-mounted retractable garden hoses for small UK gardens, patios, and courtyards, covering key specs, pros, cons, and fitting advice.",
+      "date": "2026-12-20",
+      "words": 2184,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-solar-garden-lights-for-uk-winters-2026-buying-guide",
+      "title": "Best Solar Garden Lights for UK Winters (2026 Buying Guide)",
+      "description": "Discover the best solar garden lights for UK winter conditions. Compare ground discs, spotlights, post caps, and USB-hybrid fairy lights with real specs.",
+      "date": "2026-12-20",
+      "words": 2568,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best Nappy Bins for Odour Control in the UK (2026 Buying Guide)",
-    "Best Retractable Garden Hoses for Small UK Gardens (2026 Buying Guide)",
-    "Best Solar Garden Lights for UK Winters (2026 Buying Guide)",
     "Best Rotary Clothes Lines for Small Gardens in the UK (2026 Buying Guide)",
     "Best Pressure Washers for Patios and Driveways in the UK (2026 Buying Guide)",
     "Best Camping Chairs for Lightweight Travel in the UK (2026 Buying Guide)",
@@ -513,6 +537,10 @@
     "2026-12-19: опубликовано «Best Screwdriver Sets for Home Maintenance in the UK (2026 Buying Guide)» (2598 слов, 8 источников, gemini-3.5-flash)",
     "2026-12-19: опубликовано «Best Video Baby Monitors with Long Range in the UK (2026 Buying Guide)» (2372 слов, 7 источников, gemini-3.5-flash)",
     "2026-12-19: опубликовано «Best White Noise Machines for Baby Sleep in the UK (2026 Buying Guide)» (2009 слов, 8 источников, gemini-3.5-flash)",
-    "2026-12-19: опубликовано 3 из 3, ошибок: 1"
+    "2026-12-19: опубликовано 3 из 3, ошибок: 1",
+    "2026-12-20: опубликовано «Best Nappy Bins for Odour Control in the UK (2026 Buying Guide)» (2259 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-20: опубликовано «Best Retractable Garden Hoses for Small UK Gardens (2026 Buying Guide)» (2184 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-20: опубликовано «Best Solar Garden Lights for UK Winters (2026 Buying Guide)» (2568 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-20: опубликовано 3 из 3"
   ]
 }

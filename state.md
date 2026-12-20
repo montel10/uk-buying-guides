@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-19
+Обновлено: 2026-12-20
 
-## Опубликовано (48)
+## Опубликовано (51)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -51,11 +51,11 @@
 - 2026-12-19: [Best Screwdriver Sets for Home Maintenance in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-screwdriver-sets-for-home-maintenance-in-the-uk-2026-buying-guide.html)
 - 2026-12-19: [Best Video Baby Monitors with Long Range in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-video-baby-monitors-with-long-range-in-the-uk-2026-buying-guide.html)
 - 2026-12-19: [Best White Noise Machines for Baby Sleep in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-white-noise-machines-for-baby-sleep-in-the-uk-2026-buying-guide.html)
+- 2026-12-20: [Best Nappy Bins for Odour Control in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-nappy-bins-for-odour-control-in-the-uk-2026-buying-guide.html)
+- 2026-12-20: [Best Retractable Garden Hoses for Small UK Gardens (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-retractable-garden-hoses-for-small-uk-gardens-2026-buying-guide.html)
+- 2026-12-20: [Best Solar Garden Lights for UK Winters (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-solar-garden-lights-for-uk-winters-2026-buying-guide.html)
 
 ## План тем
-- Best Nappy Bins for Odour Control in the UK (2026 Buying Guide)
-- Best Retractable Garden Hoses for Small UK Gardens (2026 Buying Guide)
-- Best Solar Garden Lights for UK Winters (2026 Buying Guide)
 - Best Rotary Clothes Lines for Small Gardens in the UK (2026 Buying Guide)
 - Best Pressure Washers for Patios and Driveways in the UK (2026 Buying Guide)
 - Best Camping Chairs for Lightweight Travel in the UK (2026 Buying Guide)
@@ -67,10 +67,6 @@
 - Best High Chairs for Small UK Dining Spaces (2026 Buying Guide)
 
 ## Последние запуски
-- 2026-12-16: опубликовано «Best Dog Grooming Clippers for Thick Coats in the UK (2026 Buying Guide)» (2476 слов, 8 источников, gemini-3.5-flash)
-- 2026-12-16: опубликовано «Best Scratching Posts for Indoor Cats in the UK (2026 Buying Guide)» (2141 слов, 8 источников, gemini-3.5-flash)
-- 2026-12-16: опубликовано 3 из 3
-- 2026-12-17: опубликовано «Best Vertical Ergonomic Mice for Wrist Support in the UK (2026 Buying Guide)» (2061 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-17: опубликовано «Best USB-C Hubs for Laptops in the UK (2026 Buying Guide)» (2350 слов, 6 источников, gemini-3.5-flash)
 - 2026-12-17: опубликовано «Best Cable Management Boxes for Home Desks in the UK (2026 Buying Guide)» (2257 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-17: опубликовано 3 из 3
@@ -82,3 +78,7 @@
 - 2026-12-19: опубликовано «Best Video Baby Monitors with Long Range in the UK (2026 Buying Guide)» (2372 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-19: опубликовано «Best White Noise Machines for Baby Sleep in the UK (2026 Buying Guide)» (2009 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-19: опубликовано 3 из 3, ошибок: 1
+- 2026-12-20: опубликовано «Best Nappy Bins for Odour Control in the UK (2026 Buying Guide)» (2259 слов, 7 источников, gemini-3.5-flash)
+- 2026-12-20: опубликовано «Best Retractable Garden Hoses for Small UK Gardens (2026 Buying Guide)» (2184 слов, 8 источников, gemini-3.5-flash)
+- 2026-12-20: опубликовано «Best Solar Garden Lights for UK Winters (2026 Buying Guide)» (2568 слов, 8 источников, gemini-3.5-flash)
+- 2026-12-20: опубликовано 3 из 3
