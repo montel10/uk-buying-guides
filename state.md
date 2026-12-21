@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-20
+Обновлено: 2026-12-21
 
-## Опубликовано (51)
+## Опубликовано (54)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -54,11 +54,11 @@
 - 2026-12-20: [Best Nappy Bins for Odour Control in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-nappy-bins-for-odour-control-in-the-uk-2026-buying-guide.html)
 - 2026-12-20: [Best Retractable Garden Hoses for Small UK Gardens (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-retractable-garden-hoses-for-small-uk-gardens-2026-buying-guide.html)
 - 2026-12-20: [Best Solar Garden Lights for UK Winters (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-solar-garden-lights-for-uk-winters-2026-buying-guide.html)
+- 2026-12-21: [Best Rotary Clothes Lines for Small Gardens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-rotary-clothes-lines-for-small-gardens-in-the-uk-2026-buying-guid.html)
+- 2026-12-21: [Best Pressure Washers for Patios and Driveways in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-pressure-washers-for-patios-and-driveways-in-the-uk-2026-buying-g.html)
+- 2026-12-21: [Best Camping Chairs for Lightweight Travel in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-camping-chairs-for-lightweight-travel-in-the-uk-2026-buying-guide.html)
 
 ## План тем
-- Best Rotary Clothes Lines for Small Gardens in the UK (2026 Buying Guide)
-- Best Pressure Washers for Patios and Driveways in the UK (2026 Buying Guide)
-- Best Camping Chairs for Lightweight Travel in the UK (2026 Buying Guide)
 - Best Blackout Blinds for Nursery Bedrooms in the UK (2026 Buying Guide)
 - Best Electric Blankets with Dual Controls in the UK (2026 Buying Guide)
 - Best Thermal Curtains for Energy Efficiency in the UK (2026 Buying Guide)
@@ -67,10 +67,6 @@
 - Best High Chairs for Small UK Dining Spaces (2026 Buying Guide)
 
 ## Последние запуски
-- 2026-12-17: опубликовано «Best USB-C Hubs for Laptops in the UK (2026 Buying Guide)» (2350 слов, 6 источников, gemini-3.5-flash)
-- 2026-12-17: опубликовано «Best Cable Management Boxes for Home Desks in the UK (2026 Buying Guide)» (2257 слов, 7 источников, gemini-3.5-flash)
-- 2026-12-17: опубликовано 3 из 3
-- 2026-12-18: опубликовано «Best Dual Monitor Arms for WFH Setups in the UK (2026 Buying Guide)» (2114 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-18: опубликовано «Best Compact Power Banks for Travel in the UK (2026 Buying Guide)» (2243 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-18: опубликовано «Best Picture Hanging Strips and Kits for Rented UK Homes (2026 Buying Guide)» (2644 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-18: опубликовано 3 из 3, ошибок: 1
@@ -82,3 +78,7 @@
 - 2026-12-20: опубликовано «Best Retractable Garden Hoses for Small UK Gardens (2026 Buying Guide)» (2184 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-20: опубликовано «Best Solar Garden Lights for UK Winters (2026 Buying Guide)» (2568 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-20: опубликовано 3 из 3
+- 2026-12-21: опубликовано «Best Rotary Clothes Lines for Small Gardens in the UK (2026 Buying Guide)» (2377 слов, 6 источников, gemini-3.5-flash)
+- 2026-12-21: опубликовано «Best Pressure Washers for Patios and Driveways in the UK (2026 Buying Guide)» (2266 слов, 7 источников, gemini-3.5-flash)
+- 2026-12-21: опубликовано «Best Camping Chairs for Lightweight Travel in the UK (2026 Buying Guide)» (1985 слов, 7 источников, gemini-3.5-flash)
+- 2026-12-21: опубликовано 3 из 3

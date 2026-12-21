@@ -458,12 +458,36 @@
       "words": 2568,
       "sources": 8,
       "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-rotary-clothes-lines-for-small-gardens-in-the-uk-2026-buying-guid",
+      "title": "Best Rotary Clothes Lines for Small Gardens in the UK (2026 Buying Guide)",
+      "description": "Honest UK guide to rotary washing lines for small gardens and patios. We compare wall-mounted, compact ground-spike, and freestanding airers.",
+      "date": "2026-12-21",
+      "words": 2377,
+      "sources": 6,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-pressure-washers-for-patios-and-driveways-in-the-uk-2026-buying-g",
+      "title": "Best Pressure Washers for Patios and Driveways in the UK (2026 Buying Guide)",
+      "description": "Compare top-rated UK pressure washers for driveways, patios, and cars in 2026. Honest review of pressure ratings, flow rates, motors, pros, and cons.",
+      "date": "2026-12-21",
+      "words": 2266,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-camping-chairs-for-lightweight-travel-in-the-uk-2026-buying-guide",
+      "title": "Best Camping Chairs for Lightweight Travel in the UK (2026 Buying Guide)",
+      "description": "Read our expert guide to the best lightweight camping chairs in the UK. Compare pack size, weight, load capacity, and comfort for hiking and travel.",
+      "date": "2026-12-21",
+      "words": 1985,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best Rotary Clothes Lines for Small Gardens in the UK (2026 Buying Guide)",
-    "Best Pressure Washers for Patios and Driveways in the UK (2026 Buying Guide)",
-    "Best Camping Chairs for Lightweight Travel in the UK (2026 Buying Guide)",
     "Best Blackout Blinds for Nursery Bedrooms in the UK (2026 Buying Guide)",
     "Best Electric Blankets with Dual Controls in the UK (2026 Buying Guide)",
     "Best Thermal Curtains for Energy Efficiency in the UK (2026 Buying Guide)",
@@ -541,6 +565,10 @@
     "2026-12-20: опубликовано «Best Nappy Bins for Odour Control in the UK (2026 Buying Guide)» (2259 слов, 7 источников, gemini-3.5-flash)",
     "2026-12-20: опубликовано «Best Retractable Garden Hoses for Small UK Gardens (2026 Buying Guide)» (2184 слов, 8 источников, gemini-3.5-flash)",
     "2026-12-20: опубликовано «Best Solar Garden Lights for UK Winters (2026 Buying Guide)» (2568 слов, 8 источников, gemini-3.5-flash)",
-    "2026-12-20: опубликовано 3 из 3"
+    "2026-12-20: опубликовано 3 из 3",
+    "2026-12-21: опубликовано «Best Rotary Clothes Lines for Small Gardens in the UK (2026 Buying Guide)» (2377 слов, 6 источников, gemini-3.5-flash)",
+    "2026-12-21: опубликовано «Best Pressure Washers for Patios and Driveways in the UK (2026 Buying Guide)» (2266 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-21: опубликовано «Best Camping Chairs for Lightweight Travel in the UK (2026 Buying Guide)» (1985 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-21: опубликовано 3 из 3"
   ]
 }
