@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-21
+Обновлено: 2026-12-22
 
-## Опубликовано (54)
+## Опубликовано (57)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -57,20 +57,16 @@
 - 2026-12-21: [Best Rotary Clothes Lines for Small Gardens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-rotary-clothes-lines-for-small-gardens-in-the-uk-2026-buying-guid.html)
 - 2026-12-21: [Best Pressure Washers for Patios and Driveways in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-pressure-washers-for-patios-and-driveways-in-the-uk-2026-buying-g.html)
 - 2026-12-21: [Best Camping Chairs for Lightweight Travel in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-camping-chairs-for-lightweight-travel-in-the-uk-2026-buying-guide.html)
+- 2026-12-22: [Best Blackout Blinds for Nursery Bedrooms in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-blackout-blinds-for-nursery-bedrooms-in-the-uk-2026-buying-guide.html)
+- 2026-12-22: [Best Electric Blankets with Dual Controls in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-electric-blankets-with-dual-controls-in-the-uk-2026-buying-guide.html)
+- 2026-12-22: [Best Digital Kitchen Scales for Precise Baking in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-digital-kitchen-scales-for-precise-baking-in-the-uk-2026-buying-g.html)
 
 ## План тем
-- Best Blackout Blinds for Nursery Bedrooms in the UK (2026 Buying Guide)
-- Best Electric Blankets with Dual Controls in the UK (2026 Buying Guide)
-- Best Thermal Curtains for Energy Efficiency in the UK (2026 Buying Guide)
-- Best Digital Kitchen Scales for Precise Baking in the UK (2026 Buying Guide)
 - Best Cordless Drills for Everyday DIY in the UK (2026 Buying Guide)
 - Best High Chairs for Small UK Dining Spaces (2026 Buying Guide)
+- Best Thermal Curtains for Energy Efficiency in the UK (2026 Buying Guide)
 
 ## Последние запуски
-- 2026-12-18: опубликовано «Best Compact Power Banks for Travel in the UK (2026 Buying Guide)» (2243 слов, 8 источников, gemini-3.5-flash)
-- 2026-12-18: опубликовано «Best Picture Hanging Strips and Kits for Rented UK Homes (2026 Buying Guide)» (2644 слов, 7 источников, gemini-3.5-flash)
-- 2026-12-18: опубликовано 3 из 3, ошибок: 1
-- 2026-12-19: опубликовано «Best Screwdriver Sets for Home Maintenance in the UK (2026 Buying Guide)» (2598 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-19: опубликовано «Best Video Baby Monitors with Long Range in the UK (2026 Buying Guide)» (2372 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-19: опубликовано «Best White Noise Machines for Baby Sleep in the UK (2026 Buying Guide)» (2009 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-19: опубликовано 3 из 3, ошибок: 1
@@ -82,3 +78,7 @@
 - 2026-12-21: опубликовано «Best Pressure Washers for Patios and Driveways in the UK (2026 Buying Guide)» (2266 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-21: опубликовано «Best Camping Chairs for Lightweight Travel in the UK (2026 Buying Guide)» (1985 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-21: опубликовано 3 из 3
+- 2026-12-22: опубликовано «Best Blackout Blinds for Nursery Bedrooms in the UK (2026 Buying Guide)» (3016 слов, 7 источников, gemini-3.5-flash)
+- 2026-12-22: опубликовано «Best Electric Blankets with Dual Controls in the UK (2026 Buying Guide)» (1193 слов, 7 источников, gemini-3.5-flash-lite)
+- 2026-12-22: опубликовано «Best Digital Kitchen Scales for Precise Baking in the UK (2026 Buying Guide)» (1191 слов, 8 источников, gemini-3.5-flash-lite)
+- 2026-12-22: опубликовано 3 из 3, ошибок: 1
