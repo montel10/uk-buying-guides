@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-22
+Обновлено: 2026-12-23
 
-## Опубликовано (57)
+## Опубликовано (60)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -60,17 +60,43 @@
 - 2026-12-22: [Best Blackout Blinds for Nursery Bedrooms in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-blackout-blinds-for-nursery-bedrooms-in-the-uk-2026-buying-guide.html)
 - 2026-12-22: [Best Electric Blankets with Dual Controls in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-electric-blankets-with-dual-controls-in-the-uk-2026-buying-guide.html)
 - 2026-12-22: [Best Digital Kitchen Scales for Precise Baking in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-digital-kitchen-scales-for-precise-baking-in-the-uk-2026-buying-g.html)
+- 2026-12-23: [Best Cordless Drills for Everyday DIY in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-cordless-drills-for-everyday-diy-in-the-uk-2026-buying-guide.html)
+- 2026-12-23: [Best High Chairs for Small UK Dining Spaces (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-high-chairs-for-small-uk-dining-spaces-2026-buying-guide.html)
+- 2026-12-23: [Best Toaster Slots for Thick Sourdough Bread in the UK](https://montel10.github.io/uk-buying-guides/best-toaster-slots-for-thick-sourdough-bread-in-the-uk.html)
 
 ## План тем
-- Best Cordless Drills for Everyday DIY in the UK (2026 Buying Guide)
-- Best High Chairs for Small UK Dining Spaces (2026 Buying Guide)
+- Best Citrus Juicers for Morning Fresh Juice in the UK
+- Best Garlic Presses for Easy Cleaning in the UK
+- Best Reusable Silicone Food Storage Bags for UK Kitchens
+- Best Bread Bins for Keeping Loaves Fresh in the UK
+- Best Coffee Grinders for French Press in the UK
+- Best Tea Infusers for Loose Leaf Tea in the UK
+- Best Mortar and Pestle Sets for Home Cooking in the UK
+- Best Ice Cube Trays with Lids for UK Freezers
+- Best Salad Spinners for Drying Greens in the UK
+- Best Butter Dishes for Keeping Butter Soft in the UK
+- Best Gravy Separators for Roast Dinners in the UK
+- Best Pastry Brushes for Baking in the UK
+- Best Rolling Pins for Pastry Making in the UK
+- Best Colanders for Draining Pasta in the UK
+- Best Meat Thermometers for Roasting in the UK
+- Best Egg Timers for Perfect Boiling in the UK
+- Best Spoon Rests for Kitchen Counters in the UK
+- Best Herb Scissors for Fresh Herbs in the UK
+- Best Lemon Squeezers for Bar and Kitchen in the UK
+- Best Apple Corers for Quick Snacks in the UK
+- Best Peeling Knives for Kitchen Prep in the UK
+- Best Pizza Stones for Crisp Crusts in the UK
+- Best Roasting Tins for Sunday Dinners in the UK
+- Best Cake Tins for Baking Enthusiasts in the UK
+- Best Muffin Trays for Home Baking in the UK
+- Best Loaf Tins for Bread Making in the UK
+- Best Casserole Dishes for One-Pot Meals in the UK
+- Best Saucepan Sets for Induction Hobs in the UK
+- Best Whks for Smooth Batter in the UK
 - Best Thermal Curtains for Energy Efficiency in the UK (2026 Buying Guide)
 
 ## Последние запуски
-- 2026-12-19: опубликовано «Best Video Baby Monitors with Long Range in the UK (2026 Buying Guide)» (2372 слов, 7 источников, gemini-3.5-flash)
-- 2026-12-19: опубликовано «Best White Noise Machines for Baby Sleep in the UK (2026 Buying Guide)» (2009 слов, 8 источников, gemini-3.5-flash)
-- 2026-12-19: опубликовано 3 из 3, ошибок: 1
-- 2026-12-20: опубликовано «Best Nappy Bins for Odour Control in the UK (2026 Buying Guide)» (2259 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-20: опубликовано «Best Retractable Garden Hoses for Small UK Gardens (2026 Buying Guide)» (2184 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-20: опубликовано «Best Solar Garden Lights for UK Winters (2026 Buying Guide)» (2568 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-20: опубликовано 3 из 3
@@ -82,3 +108,7 @@
 - 2026-12-22: опубликовано «Best Electric Blankets with Dual Controls in the UK (2026 Buying Guide)» (1193 слов, 7 источников, gemini-3.5-flash-lite)
 - 2026-12-22: опубликовано «Best Digital Kitchen Scales for Precise Baking in the UK (2026 Buying Guide)» (1191 слов, 8 источников, gemini-3.5-flash-lite)
 - 2026-12-22: опубликовано 3 из 3, ошибок: 1
+- 2026-12-23: опубликовано «Best Cordless Drills for Everyday DIY in the UK (2026 Buying Guide)» (1358 слов, 7 источников, gemini-3.5-flash-lite)
+- 2026-12-23: опубликовано «Best High Chairs for Small UK Dining Spaces (2026 Buying Guide)» (1768 слов, 4 источников, gemini-3.5-flash)
+- 2026-12-23: опубликовано «Best Toaster Slots for Thick Sourdough Bread in the UK» (1129 слов, 8 источников, gemini-3.5-flash-lite)
+- 2026-12-23: опубликовано 3 из 3, ошибок: 1
