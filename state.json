@@ -539,12 +539,36 @@
       "words": 1129,
       "sources": 8,
       "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "slug": "best-citrus-juicers-for-morning-fresh-juice-in-the-uk-2026-buying-guid",
+      "title": "Best Citrus Juicers for Morning Fresh Juice in the UK (2026 Buying Guide)",
+      "description": "Compare the best citrus juicers for UK kitchens. Read detailed reviews on motor power, pulp control, container capacity, pros, and cons.",
+      "date": "2026-12-24",
+      "words": 1717,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-garlic-presses-for-easy-cleaning-in-the-uk-2026-uk-buying-guide",
+      "title": "Best Garlic Presses for Easy Cleaning in the UK (2026 UK Buying Guide)",
+      "description": "Honest UK guide to the best easy-clean garlic presses. We evaluate removable sieves, built-in cleaners, two-piece designs, and dishwasher safety.",
+      "date": "2026-12-24",
+      "words": 2364,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-reusable-silicone-food-storage-bags-uk-2026-buying-guide",
+      "title": "Best Reusable Silicone Food Storage Bags UK (2026 Buying Guide)",
+      "description": "Discover the best reusable silicone food storage bags for UK kitchens. Compare Stasher, OXO, Moonmoon, SplF and Zip Top for meal prep and leakproof storage.",
+      "date": "2026-12-24",
+      "words": 1922,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best Citrus Juicers for Morning Fresh Juice in the UK",
-    "Best Garlic Presses for Easy Cleaning in the UK",
-    "Best Reusable Silicone Food Storage Bags for UK Kitchens",
     "Best Bread Bins for Keeping Loaves Fresh in the UK",
     "Best Coffee Grinders for French Press in the UK",
     "Best Tea Infusers for Loose Leaf Tea in the UK",
@@ -655,6 +679,10 @@
     "2026-12-23: опубликовано «Best Cordless Drills for Everyday DIY in the UK (2026 Buying Guide)» (1358 слов, 7 источников, gemini-3.5-flash-lite)",
     "2026-12-23: опубликовано «Best High Chairs for Small UK Dining Spaces (2026 Buying Guide)» (1768 слов, 4 источников, gemini-3.5-flash)",
     "2026-12-23: опубликовано «Best Toaster Slots for Thick Sourdough Bread in the UK» (1129 слов, 8 источников, gemini-3.5-flash-lite)",
-    "2026-12-23: опубликовано 3 из 3, ошибок: 1"
+    "2026-12-23: опубликовано 3 из 3, ошибок: 1",
+    "2026-12-24: опубликовано «Best Citrus Juicers for Morning Fresh Juice in the UK (2026 Buying Guide)» (1717 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-24: опубликовано «Best Garlic Presses for Easy Cleaning in the UK (2026 UK Buying Guide)» (2364 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-24: опубликовано «Best Reusable Silicone Food Storage Bags UK (2026 Buying Guide)» (1922 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-24: опубликовано 3 из 3"
   ]
 }
