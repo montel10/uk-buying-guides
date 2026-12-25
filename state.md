@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-24
+Обновлено: 2026-12-25
 
-## Опубликовано (63)
+## Опубликовано (66)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -66,11 +66,11 @@
 - 2026-12-24: [Best Citrus Juicers for Morning Fresh Juice in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-citrus-juicers-for-morning-fresh-juice-in-the-uk-2026-buying-guid.html)
 - 2026-12-24: [Best Garlic Presses for Easy Cleaning in the UK (2026 UK Buying Guide)](https://montel10.github.io/uk-buying-guides/best-garlic-presses-for-easy-cleaning-in-the-uk-2026-uk-buying-guide.html)
 - 2026-12-24: [Best Reusable Silicone Food Storage Bags UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-reusable-silicone-food-storage-bags-uk-2026-buying-guide.html)
+- 2026-12-25: [Best Bread Bins for Keeping Loaves Fresh in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-bread-bins-for-keeping-loaves-fresh-in-the-uk-2026-buying-guide.html)
+- 2026-12-25: [Best Coffee Grinders for French Press in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-coffee-grinders-for-french-press-in-the-uk-2026-buying-guide.html)
+- 2026-12-25: [Best Tea Infusers for Loose Leaf Tea in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-tea-infusers-for-loose-leaf-tea-in-the-uk-2026-buying-guide.html)
 
 ## План тем
-- Best Bread Bins for Keeping Loaves Fresh in the UK
-- Best Coffee Grinders for French Press in the UK
-- Best Tea Infusers for Loose Leaf Tea in the UK
 - Best Mortar and Pestle Sets for Home Cooking in the UK
 - Best Ice Cube Trays with Lids for UK Freezers
 - Best Salad Spinners for Drying Greens in the UK
@@ -97,10 +97,6 @@
 - Best Thermal Curtains for Energy Efficiency in the UK (2026 Buying Guide)
 
 ## Последние запуски
-- 2026-12-21: опубликовано «Best Pressure Washers for Patios and Driveways in the UK (2026 Buying Guide)» (2266 слов, 7 источников, gemini-3.5-flash)
-- 2026-12-21: опубликовано «Best Camping Chairs for Lightweight Travel in the UK (2026 Buying Guide)» (1985 слов, 7 источников, gemini-3.5-flash)
-- 2026-12-21: опубликовано 3 из 3
-- 2026-12-22: опубликовано «Best Blackout Blinds for Nursery Bedrooms in the UK (2026 Buying Guide)» (3016 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-22: опубликовано «Best Electric Blankets with Dual Controls in the UK (2026 Buying Guide)» (1193 слов, 7 источников, gemini-3.5-flash-lite)
 - 2026-12-22: опубликовано «Best Digital Kitchen Scales for Precise Baking in the UK (2026 Buying Guide)» (1191 слов, 8 источников, gemini-3.5-flash-lite)
 - 2026-12-22: опубликовано 3 из 3, ошибок: 1
@@ -112,3 +108,7 @@
 - 2026-12-24: опубликовано «Best Garlic Presses for Easy Cleaning in the UK (2026 UK Buying Guide)» (2364 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-24: опубликовано «Best Reusable Silicone Food Storage Bags UK (2026 Buying Guide)» (1922 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-24: опубликовано 3 из 3
+- 2026-12-25: опубликовано «Best Bread Bins for Keeping Loaves Fresh in the UK (2026 Buying Guide)» (2431 слов, 8 источников, gemini-3.5-flash)
+- 2026-12-25: опубликовано «Best Coffee Grinders for French Press in the UK (2026 Buying Guide)» (2207 слов, 8 источников, gemini-3.5-flash)
+- 2026-12-25: опубликовано «Best Tea Infusers for Loose Leaf Tea in the UK (2026 Buying Guide)» (2361 слов, 7 источников, gemini-3.5-flash)
+- 2026-12-25: опубликовано 3 из 3

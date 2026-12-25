@@ -566,12 +566,36 @@
       "words": 1922,
       "sources": 8,
       "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-bread-bins-for-keeping-loaves-fresh-in-the-uk-2026-buying-guide",
+      "title": "Best Bread Bins for Keeping Loaves Fresh in the UK (2026 Buying Guide)",
+      "description": "Keep your sourdough, wholemeal, and rolls soft without mould. Compare top UK bread bins made of steel, bamboo, and melamine for every worktop size.",
+      "date": "2026-12-25",
+      "words": 2431,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-coffee-grinders-for-french-press-in-the-uk-2026-buying-guide",
+      "title": "Best Coffee Grinders for French Press in the UK (2026 Buying Guide)",
+      "description": "Compare the best electric and manual coffee grinders for French press in the UK. Find the ideal burr grinder for consistent coarse grounds and rich flavour.",
+      "date": "2026-12-25",
+      "words": 2207,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-tea-infusers-for-loose-leaf-tea-in-the-uk-2026-buying-guide",
+      "title": "Best Tea Infusers for Loose Leaf Tea in the UK (2026 Buying Guide)",
+      "description": "Compare top tea infusers for loose leaf tea in the UK. Detailed analysis of basket infusers, tea balls, and bottom-dispensing tea makers.",
+      "date": "2026-12-25",
+      "words": 2361,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best Bread Bins for Keeping Loaves Fresh in the UK",
-    "Best Coffee Grinders for French Press in the UK",
-    "Best Tea Infusers for Loose Leaf Tea in the UK",
     "Best Mortar and Pestle Sets for Home Cooking in the UK",
     "Best Ice Cube Trays with Lids for UK Freezers",
     "Best Salad Spinners for Drying Greens in the UK",
@@ -683,6 +707,10 @@
     "2026-12-24: опубликовано «Best Citrus Juicers for Morning Fresh Juice in the UK (2026 Buying Guide)» (1717 слов, 8 источников, gemini-3.5-flash)",
     "2026-12-24: опубликовано «Best Garlic Presses for Easy Cleaning in the UK (2026 UK Buying Guide)» (2364 слов, 7 источников, gemini-3.5-flash)",
     "2026-12-24: опубликовано «Best Reusable Silicone Food Storage Bags UK (2026 Buying Guide)» (1922 слов, 8 источников, gemini-3.5-flash)",
-    "2026-12-24: опубликовано 3 из 3"
+    "2026-12-24: опубликовано 3 из 3",
+    "2026-12-25: опубликовано «Best Bread Bins for Keeping Loaves Fresh in the UK (2026 Buying Guide)» (2431 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-25: опубликовано «Best Coffee Grinders for French Press in the UK (2026 Buying Guide)» (2207 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-25: опубликовано «Best Tea Infusers for Loose Leaf Tea in the UK (2026 Buying Guide)» (2361 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-25: опубликовано 3 из 3"
   ]
 }
