@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-26
+Обновлено: 2026-12-27
 
-## Опубликовано (69)
+## Опубликовано (72)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -72,11 +72,11 @@
 - 2026-12-26: [Best Mortar and Pestle Sets for Home Cooking in the UK (2026 UK Buying Guide)](https://montel10.github.io/uk-buying-guides/best-mortar-and-pestle-sets-for-home-cooking-in-the-uk-2026-uk-buying.html)
 - 2026-12-26: [Best Ice Cube Trays with Lids for UK Freezers (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-ice-cube-trays-with-lids-for-uk-freezers-2026-buying-guide.html)
 - 2026-12-26: [Best Salad Spinners for Drying Greens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-salad-spinners-for-drying-greens-in-the-uk-2026-buying-guide.html)
+- 2026-12-27: [Best Butter Dishes for Keeping Butter Soft in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-butter-dishes-for-keeping-butter-soft-in-the-uk-2026-buying-guide.html)
+- 2026-12-27: [Best Gravy Separators for Roast Dinners in the UK](https://montel10.github.io/uk-buying-guides/best-gravy-separators-for-roast-dinners-in-the-uk.html)
+- 2026-12-27: [Best Pastry Brushes for Baking in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-pastry-brushes-for-baking-in-the-uk-2026-buying-guide.html)
 
 ## План тем
-- Best Butter Dishes for Keeping Butter Soft in the UK
-- Best Gravy Separators for Roast Dinners in the UK
-- Best Pastry Brushes for Baking in the UK
 - Best Rolling Pins for Pastry Making in the UK
 - Best Colanders for Draining Pasta in the UK
 - Best Meat Thermometers for Roasting in the UK
@@ -97,10 +97,6 @@
 - Best Thermal Curtains for Energy Efficiency in the UK (2026 Buying Guide)
 
 ## Последние запуски
-- 2026-12-23: опубликовано «Best High Chairs for Small UK Dining Spaces (2026 Buying Guide)» (1768 слов, 4 источников, gemini-3.5-flash)
-- 2026-12-23: опубликовано «Best Toaster Slots for Thick Sourdough Bread in the UK» (1129 слов, 8 источников, gemini-3.5-flash-lite)
-- 2026-12-23: опубликовано 3 из 3, ошибок: 1
-- 2026-12-24: опубликовано «Best Citrus Juicers for Morning Fresh Juice in the UK (2026 Buying Guide)» (1717 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-24: опубликовано «Best Garlic Presses for Easy Cleaning in the UK (2026 UK Buying Guide)» (2364 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-24: опубликовано «Best Reusable Silicone Food Storage Bags UK (2026 Buying Guide)» (1922 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-24: опубликовано 3 из 3
@@ -112,3 +108,7 @@
 - 2026-12-26: опубликовано «Best Ice Cube Trays with Lids for UK Freezers (2026 Buying Guide)» (2920 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-26: опубликовано «Best Salad Spinners for Drying Greens in the UK (2026 Buying Guide)» (2421 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-26: опубликовано 3 из 3
+- 2026-12-27: опубликовано «Best Butter Dishes for Keeping Butter Soft in the UK (2026 Buying Guide)» (1965 слов, 7 источников, gemini-3.5-flash)
+- 2026-12-27: опубликовано «Best Gravy Separators for Roast Dinners in the UK» (1108 слов, 4 источников, gemini-3.5-flash-lite)
+- 2026-12-27: опубликовано «Best Pastry Brushes for Baking in the UK (2026 Buying Guide)» (2146 слов, 6 источников, gemini-3.5-flash)
+- 2026-12-27: опубликовано 3 из 3

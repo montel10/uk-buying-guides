@@ -620,12 +620,36 @@
       "words": 2421,
       "sources": 7,
       "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-butter-dishes-for-keeping-butter-soft-in-the-uk-2026-buying-guide",
+      "title": "Best Butter Dishes for Keeping Butter Soft in the UK (2026 Buying Guide)",
+      "description": "Find the best butter dishes and crocks in the UK to keep butter soft and spreadable. Honest guide covering glass, porcelain, enamel, and water-sealed models.",
+      "date": "2026-12-27",
+      "words": 1965,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-gravy-separators-for-roast-dinners-in-the-uk",
+      "title": "Best Gravy Separators for Roast Dinners in the UK",
+      "description": "Discover the best gravy and fat separators for your UK Sunday roast, with expert buying criteria, pros, cons, and honest downsides.",
+      "date": "2026-12-27",
+      "words": 1108,
+      "sources": 4,
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "slug": "best-pastry-brushes-for-baking-in-the-uk-2026-buying-guide",
+      "title": "Best Pastry Brushes for Baking in the UK (2026 Buying Guide)",
+      "description": "Compare the top pastry brushes for UK home bakers. Honest reviews of natural boar bristle and silicone brushes for egg washes, glazes, and basting.",
+      "date": "2026-12-27",
+      "words": 2146,
+      "sources": 6,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best Butter Dishes for Keeping Butter Soft in the UK",
-    "Best Gravy Separators for Roast Dinners in the UK",
-    "Best Pastry Brushes for Baking in the UK",
     "Best Rolling Pins for Pastry Making in the UK",
     "Best Colanders for Draining Pasta in the UK",
     "Best Meat Thermometers for Roasting in the UK",
@@ -739,6 +763,10 @@
     "2026-12-26: опубликовано «Best Mortar and Pestle Sets for Home Cooking in the UK (2026 UK Buying Guide)» (2641 слов, 7 источников, gemini-3.5-flash)",
     "2026-12-26: опубликовано «Best Ice Cube Trays with Lids for UK Freezers (2026 Buying Guide)» (2920 слов, 7 источников, gemini-3.5-flash)",
     "2026-12-26: опубликовано «Best Salad Spinners for Drying Greens in the UK (2026 Buying Guide)» (2421 слов, 7 источников, gemini-3.5-flash)",
-    "2026-12-26: опубликовано 3 из 3"
+    "2026-12-26: опубликовано 3 из 3",
+    "2026-12-27: опубликовано «Best Butter Dishes for Keeping Butter Soft in the UK (2026 Buying Guide)» (1965 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-27: опубликовано «Best Gravy Separators for Roast Dinners in the UK» (1108 слов, 4 источников, gemini-3.5-flash-lite)",
+    "2026-12-27: опубликовано «Best Pastry Brushes for Baking in the UK (2026 Buying Guide)» (2146 слов, 6 источников, gemini-3.5-flash)",
+    "2026-12-27: опубликовано 3 из 3"
   ]
 }
