@@ -647,12 +647,36 @@
       "words": 2146,
       "sources": 6,
       "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-rolling-pins-for-pastry-making-in-the-uk-2026-uk-buying-guide",
+      "title": "Best Rolling Pins for Pastry Making in the UK (2026 UK Buying Guide)",
+      "description": "Honest UK guide to the best rolling pins for pastry making. Compare classic wooden dowels, French tapered pins, cold marble, and adjustable steel models.",
+      "date": "2026-12-28",
+      "words": 2405,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-colanders-for-draining-pasta-in-the-uk-2026-buying-guide",
+      "title": "Best Colanders for Draining Pasta in the UK (2026 Buying Guide)",
+      "description": "Compare top stainless steel, over-the-sink, and nesting colanders for draining pasta safely and quickly in UK kitchens, based on expert specs and reviews.",
+      "date": "2026-12-28",
+      "words": 2455,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-meat-thermometers-for-roasting-in-the-uk-2026-buying-guide",
+      "title": "Best Meat Thermometers for Roasting in the UK (2026 Buying Guide)",
+      "description": "Find the best meat thermometers for Sunday roasts and festive cooking in the UK, comparing instant-read probes, analogue dials, and smart wireless devices.",
+      "date": "2026-12-28",
+      "words": 1923,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best Rolling Pins for Pastry Making in the UK",
-    "Best Colanders for Draining Pasta in the UK",
-    "Best Meat Thermometers for Roasting in the UK",
     "Best Egg Timers for Perfect Boiling in the UK",
     "Best Spoon Rests for Kitchen Counters in the UK",
     "Best Herb Scissors for Fresh Herbs in the UK",
@@ -767,6 +791,10 @@
     "2026-12-27: опубликовано «Best Butter Dishes for Keeping Butter Soft in the UK (2026 Buying Guide)» (1965 слов, 7 источников, gemini-3.5-flash)",
     "2026-12-27: опубликовано «Best Gravy Separators for Roast Dinners in the UK» (1108 слов, 4 источников, gemini-3.5-flash-lite)",
     "2026-12-27: опубликовано «Best Pastry Brushes for Baking in the UK (2026 Buying Guide)» (2146 слов, 6 источников, gemini-3.5-flash)",
-    "2026-12-27: опубликовано 3 из 3"
+    "2026-12-27: опубликовано 3 из 3",
+    "2026-12-28: опубликовано «Best Rolling Pins for Pastry Making in the UK (2026 UK Buying Guide)» (2405 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-28: опубликовано «Best Colanders for Draining Pasta in the UK (2026 Buying Guide)» (2455 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-28: опубликовано «Best Meat Thermometers for Roasting in the UK (2026 Buying Guide)» (1923 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-28: опубликовано 3 из 3"
   ]
 }
