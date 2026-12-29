@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-28
+Обновлено: 2026-12-29
 
-## Опубликовано (75)
+## Опубликовано (78)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -78,12 +78,11 @@
 - 2026-12-28: [Best Rolling Pins for Pastry Making in the UK (2026 UK Buying Guide)](https://montel10.github.io/uk-buying-guides/best-rolling-pins-for-pastry-making-in-the-uk-2026-uk-buying-guide.html)
 - 2026-12-28: [Best Colanders for Draining Pasta in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-colanders-for-draining-pasta-in-the-uk-2026-buying-guide.html)
 - 2026-12-28: [Best Meat Thermometers for Roasting in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-meat-thermometers-for-roasting-in-the-uk-2026-buying-guide.html)
+- 2026-12-29: [Best Spoon Rests for Kitchen Counters in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-spoon-rests-for-kitchen-counters-in-the-uk-2026-buying-guide.html)
+- 2026-12-29: [Best Herb Scissors for Fresh Herbs in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-herb-scissors-for-fresh-herbs-in-the-uk-2026-buying-guide.html)
+- 2026-12-29: [Best Lemon Squeezers for Bar and Kitchen in the UK](https://montel10.github.io/uk-buying-guides/best-lemon-squeezers-for-bar-and-kitchen-in-the-uk.html)
 
 ## План тем
-- Best Egg Timers for Perfect Boiling in the UK
-- Best Spoon Rests for Kitchen Counters in the UK
-- Best Herb Scissors for Fresh Herbs in the UK
-- Best Lemon Squeezers for Bar and Kitchen in the UK
 - Best Apple Corers for Quick Snacks in the UK
 - Best Peeling Knives for Kitchen Prep in the UK
 - Best Pizza Stones for Crisp Crusts in the UK
@@ -95,12 +94,9 @@
 - Best Saucepan Sets for Induction Hobs in the UK
 - Best Whks for Smooth Batter in the UK
 - Best Thermal Curtains for Energy Efficiency in the UK (2026 Buying Guide)
+- Best Egg Timers for Perfect Boiling in the UK
 
 ## Последние запуски
-- 2026-12-25: опубликовано «Best Coffee Grinders for French Press in the UK (2026 Buying Guide)» (2207 слов, 8 источников, gemini-3.5-flash)
-- 2026-12-25: опубликовано «Best Tea Infusers for Loose Leaf Tea in the UK (2026 Buying Guide)» (2361 слов, 7 источников, gemini-3.5-flash)
-- 2026-12-25: опубликовано 3 из 3
-- 2026-12-26: опубликовано «Best Mortar and Pestle Sets for Home Cooking in the UK (2026 UK Buying Guide)» (2641 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-26: опубликовано «Best Ice Cube Trays with Lids for UK Freezers (2026 Buying Guide)» (2920 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-26: опубликовано «Best Salad Spinners for Drying Greens in the UK (2026 Buying Guide)» (2421 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-26: опубликовано 3 из 3
@@ -112,3 +108,7 @@
 - 2026-12-28: опубликовано «Best Colanders for Draining Pasta in the UK (2026 Buying Guide)» (2455 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-28: опубликовано «Best Meat Thermometers for Roasting in the UK (2026 Buying Guide)» (1923 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-28: опубликовано 3 из 3
+- 2026-12-29: опубликовано «Best Spoon Rests for Kitchen Counters in the UK (2026 Buying Guide)» (2273 слов, 8 источников, gemini-3.5-flash)
+- 2026-12-29: опубликовано «Best Herb Scissors for Fresh Herbs in the UK (2026 Buying Guide)» (2558 слов, 6 источников, gemini-3.5-flash)
+- 2026-12-29: опубликовано «Best Lemon Squeezers for Bar and Kitchen in the UK» (1084 слов, 6 источников, gemini-3.5-flash-lite)
+- 2026-12-29: опубликовано 3 из 3, ошибок: 1
