@@ -701,12 +701,36 @@
       "words": 1084,
       "sources": 6,
       "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "slug": "best-apple-corers-for-quick-snacks-in-the-uk-2026-buying-guide",
+      "title": "Best Apple Corers for Quick Snacks in the UK (2026 Buying Guide)",
+      "description": "Discover the best apple corers and slicers for quick UK snacks and baking. Compare top models from OXO, PrepWorks, Zulay, and Newness.",
+      "date": "2026-12-30",
+      "words": 2047,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-peeling-knives-for-kitchen-prep-in-the-uk-2026-buying-guide",
+      "title": "Best Peeling Knives for Kitchen Prep in the UK (2026 Buying Guide)",
+      "description": "Looking for the best peeling knife in the UK? Compare top-rated paring, bird’s beak, and spear-point knives for detailed vegetable and fruit prep.",
+      "date": "2026-12-30",
+      "words": 2344,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-pizza-stones-for-crisp-crusts-in-the-uk-2026-buying-guide",
+      "title": "Best Pizza Stones for Crisp Crusts in the UK (2026 Buying Guide)",
+      "description": "Compare the best pizza stones and baking steels for crisp crusts in UK home ovens and BBQs. Read expert tips on cordierite, clay, steel, and care.",
+      "date": "2026-12-30",
+      "words": 2554,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best Apple Corers for Quick Snacks in the UK",
-    "Best Peeling Knives for Kitchen Prep in the UK",
-    "Best Pizza Stones for Crisp Crusts in the UK",
     "Best Roasting Tins for Sunday Dinners in the UK",
     "Best Cake Tins for Baking Enthusiasts in the UK",
     "Best Muffin Trays for Home Baking in the UK",
@@ -823,6 +847,10 @@
     "2026-12-29: опубликовано «Best Spoon Rests for Kitchen Counters in the UK (2026 Buying Guide)» (2273 слов, 8 источников, gemini-3.5-flash)",
     "2026-12-29: опубликовано «Best Herb Scissors for Fresh Herbs in the UK (2026 Buying Guide)» (2558 слов, 6 источников, gemini-3.5-flash)",
     "2026-12-29: опубликовано «Best Lemon Squeezers for Bar and Kitchen in the UK» (1084 слов, 6 источников, gemini-3.5-flash-lite)",
-    "2026-12-29: опубликовано 3 из 3, ошибок: 1"
+    "2026-12-29: опубликовано 3 из 3, ошибок: 1",
+    "2026-12-30: опубликовано «Best Apple Corers for Quick Snacks in the UK (2026 Buying Guide)» (2047 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-30: опубликовано «Best Peeling Knives for Kitchen Prep in the UK (2026 Buying Guide)» (2344 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-30: опубликовано «Best Pizza Stones for Crisp Crusts in the UK (2026 Buying Guide)» (2554 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-30: опубликовано 3 из 3"
   ]
 }

@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-29
+Обновлено: 2026-12-30
 
-## Опубликовано (78)
+## Опубликовано (81)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -81,11 +81,11 @@
 - 2026-12-29: [Best Spoon Rests for Kitchen Counters in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-spoon-rests-for-kitchen-counters-in-the-uk-2026-buying-guide.html)
 - 2026-12-29: [Best Herb Scissors for Fresh Herbs in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-herb-scissors-for-fresh-herbs-in-the-uk-2026-buying-guide.html)
 - 2026-12-29: [Best Lemon Squeezers for Bar and Kitchen in the UK](https://montel10.github.io/uk-buying-guides/best-lemon-squeezers-for-bar-and-kitchen-in-the-uk.html)
+- 2026-12-30: [Best Apple Corers for Quick Snacks in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-apple-corers-for-quick-snacks-in-the-uk-2026-buying-guide.html)
+- 2026-12-30: [Best Peeling Knives for Kitchen Prep in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-peeling-knives-for-kitchen-prep-in-the-uk-2026-buying-guide.html)
+- 2026-12-30: [Best Pizza Stones for Crisp Crusts in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-pizza-stones-for-crisp-crusts-in-the-uk-2026-buying-guide.html)
 
 ## План тем
-- Best Apple Corers for Quick Snacks in the UK
-- Best Peeling Knives for Kitchen Prep in the UK
-- Best Pizza Stones for Crisp Crusts in the UK
 - Best Roasting Tins for Sunday Dinners in the UK
 - Best Cake Tins for Baking Enthusiasts in the UK
 - Best Muffin Trays for Home Baking in the UK
@@ -97,10 +97,6 @@
 - Best Egg Timers for Perfect Boiling in the UK
 
 ## Последние запуски
-- 2026-12-26: опубликовано «Best Ice Cube Trays with Lids for UK Freezers (2026 Buying Guide)» (2920 слов, 7 источников, gemini-3.5-flash)
-- 2026-12-26: опубликовано «Best Salad Spinners for Drying Greens in the UK (2026 Buying Guide)» (2421 слов, 7 источников, gemini-3.5-flash)
-- 2026-12-26: опубликовано 3 из 3
-- 2026-12-27: опубликовано «Best Butter Dishes for Keeping Butter Soft in the UK (2026 Buying Guide)» (1965 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-27: опубликовано «Best Gravy Separators for Roast Dinners in the UK» (1108 слов, 4 источников, gemini-3.5-flash-lite)
 - 2026-12-27: опубликовано «Best Pastry Brushes for Baking in the UK (2026 Buying Guide)» (2146 слов, 6 источников, gemini-3.5-flash)
 - 2026-12-27: опубликовано 3 из 3
@@ -112,3 +108,7 @@
 - 2026-12-29: опубликовано «Best Herb Scissors for Fresh Herbs in the UK (2026 Buying Guide)» (2558 слов, 6 источников, gemini-3.5-flash)
 - 2026-12-29: опубликовано «Best Lemon Squeezers for Bar and Kitchen in the UK» (1084 слов, 6 источников, gemini-3.5-flash-lite)
 - 2026-12-29: опубликовано 3 из 3, ошибок: 1
+- 2026-12-30: опубликовано «Best Apple Corers for Quick Snacks in the UK (2026 Buying Guide)» (2047 слов, 8 источников, gemini-3.5-flash)
+- 2026-12-30: опубликовано «Best Peeling Knives for Kitchen Prep in the UK (2026 Buying Guide)» (2344 слов, 7 источников, gemini-3.5-flash)
+- 2026-12-30: опубликовано «Best Pizza Stones for Crisp Crusts in the UK (2026 Buying Guide)» (2554 слов, 8 источников, gemini-3.5-flash)
+- 2026-12-30: опубликовано 3 из 3
