@@ -728,12 +728,36 @@
       "words": 2554,
       "sources": 8,
       "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-roasting-tins-for-sunday-dinners-in-the-uk-2026-buying-guide",
+      "title": "Best Roasting Tins for Sunday Dinners in the UK (2026 Buying Guide)",
+      "description": "Honest UK buying guide for Sunday dinner roasting tins. Compare heavy-gauge carbon steel, non-stick coatings, deep sides, and hob safety.",
+      "date": "2026-12-31",
+      "words": 2028,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-cake-tins-for-baking-enthusiasts-in-the-uk-2026-buying-guide",
+      "title": "Best Cake Tins for Baking Enthusiasts in the UK (2026 Buying Guide)",
+      "description": "Guide to the best cake tins in the UK for baking enthusiasts, covering springform, extra-deep, loaf, and bundt moulds. Features, pros, cons & advice.",
+      "date": "2026-12-31",
+      "words": 2156,
+      "sources": 8,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-muffin-trays-for-home-baking-in-the-uk-2026-buying-guide",
+      "title": "Best Muffin Trays for Home Baking in the UK (2026 Buying Guide)",
+      "description": "Discover the best muffin trays for UK home bakers. Honest reviews of carbon steel and silicone muffin tins based on non-stick quality, size and durability.",
+      "date": "2026-12-31",
+      "words": 2486,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best Roasting Tins for Sunday Dinners in the UK",
-    "Best Cake Tins for Baking Enthusiasts in the UK",
-    "Best Muffin Trays for Home Baking in the UK",
     "Best Loaf Tins for Bread Making in the UK",
     "Best Casserole Dishes for One-Pot Meals in the UK",
     "Best Saucepan Sets for Induction Hobs in the UK",
@@ -851,6 +875,10 @@
     "2026-12-30: опубликовано «Best Apple Corers for Quick Snacks in the UK (2026 Buying Guide)» (2047 слов, 8 источников, gemini-3.5-flash)",
     "2026-12-30: опубликовано «Best Peeling Knives for Kitchen Prep in the UK (2026 Buying Guide)» (2344 слов, 7 источников, gemini-3.5-flash)",
     "2026-12-30: опубликовано «Best Pizza Stones for Crisp Crusts in the UK (2026 Buying Guide)» (2554 слов, 8 источников, gemini-3.5-flash)",
-    "2026-12-30: опубликовано 3 из 3"
+    "2026-12-30: опубликовано 3 из 3",
+    "2026-12-31: опубликовано «Best Roasting Tins for Sunday Dinners in the UK (2026 Buying Guide)» (2028 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-31: опубликовано «Best Cake Tins for Baking Enthusiasts in the UK (2026 Buying Guide)» (2156 слов, 8 источников, gemini-3.5-flash)",
+    "2026-12-31: опубликовано «Best Muffin Trays for Home Baking in the UK (2026 Buying Guide)» (2486 слов, 7 источников, gemini-3.5-flash)",
+    "2026-12-31: опубликовано 3 из 3"
   ]
 }

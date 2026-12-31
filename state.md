@@ -1,8 +1,8 @@
 # state.md (генерируется scripts/agent.py, не редактировать вручную)
 
-Обновлено: 2026-12-30
+Обновлено: 2026-12-31
 
-## Опубликовано (81)
+## Опубликовано (84)
 - 2026-12-02: [Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-air-fryers-for-small-kitchens-in-the-uk-2026-buying-guide.html)
 - 2026-12-02: [Best Smart Doorbells Without Monthly Subscription Fees in the UK](https://montel10.github.io/uk-buying-guides/best-smart-doorbells-without-monthly-subscription-fees-in-the-uk.html)
 - 2026-12-02: [Best portable power stations for UK camping trips](https://montel10.github.io/uk-buying-guides/best-portable-power-stations-for-uk-camping-trips.html)
@@ -84,11 +84,11 @@
 - 2026-12-30: [Best Apple Corers for Quick Snacks in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-apple-corers-for-quick-snacks-in-the-uk-2026-buying-guide.html)
 - 2026-12-30: [Best Peeling Knives for Kitchen Prep in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-peeling-knives-for-kitchen-prep-in-the-uk-2026-buying-guide.html)
 - 2026-12-30: [Best Pizza Stones for Crisp Crusts in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-pizza-stones-for-crisp-crusts-in-the-uk-2026-buying-guide.html)
+- 2026-12-31: [Best Roasting Tins for Sunday Dinners in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-roasting-tins-for-sunday-dinners-in-the-uk-2026-buying-guide.html)
+- 2026-12-31: [Best Cake Tins for Baking Enthusiasts in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-cake-tins-for-baking-enthusiasts-in-the-uk-2026-buying-guide.html)
+- 2026-12-31: [Best Muffin Trays for Home Baking in the UK (2026 Buying Guide)](https://montel10.github.io/uk-buying-guides/best-muffin-trays-for-home-baking-in-the-uk-2026-buying-guide.html)
 
 ## План тем
-- Best Roasting Tins for Sunday Dinners in the UK
-- Best Cake Tins for Baking Enthusiasts in the UK
-- Best Muffin Trays for Home Baking in the UK
 - Best Loaf Tins for Bread Making in the UK
 - Best Casserole Dishes for One-Pot Meals in the UK
 - Best Saucepan Sets for Induction Hobs in the UK
@@ -97,10 +97,6 @@
 - Best Egg Timers for Perfect Boiling in the UK
 
 ## Последние запуски
-- 2026-12-27: опубликовано «Best Gravy Separators for Roast Dinners in the UK» (1108 слов, 4 источников, gemini-3.5-flash-lite)
-- 2026-12-27: опубликовано «Best Pastry Brushes for Baking in the UK (2026 Buying Guide)» (2146 слов, 6 источников, gemini-3.5-flash)
-- 2026-12-27: опубликовано 3 из 3
-- 2026-12-28: опубликовано «Best Rolling Pins for Pastry Making in the UK (2026 UK Buying Guide)» (2405 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-28: опубликовано «Best Colanders for Draining Pasta in the UK (2026 Buying Guide)» (2455 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-28: опубликовано «Best Meat Thermometers for Roasting in the UK (2026 Buying Guide)» (1923 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-28: опубликовано 3 из 3
@@ -112,3 +108,7 @@
 - 2026-12-30: опубликовано «Best Peeling Knives for Kitchen Prep in the UK (2026 Buying Guide)» (2344 слов, 7 источников, gemini-3.5-flash)
 - 2026-12-30: опубликовано «Best Pizza Stones for Crisp Crusts in the UK (2026 Buying Guide)» (2554 слов, 8 источников, gemini-3.5-flash)
 - 2026-12-30: опубликовано 3 из 3
+- 2026-12-31: опубликовано «Best Roasting Tins for Sunday Dinners in the UK (2026 Buying Guide)» (2028 слов, 7 источников, gemini-3.5-flash)
+- 2026-12-31: опубликовано «Best Cake Tins for Baking Enthusiasts in the UK (2026 Buying Guide)» (2156 слов, 8 источников, gemini-3.5-flash)
+- 2026-12-31: опубликовано «Best Muffin Trays for Home Baking in the UK (2026 Buying Guide)» (2486 слов, 7 источников, gemini-3.5-flash)
+- 2026-12-31: опубликовано 3 из 3
