@@ -782,12 +782,66 @@
       "words": 2405,
       "sources": 8,
       "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-thermal-curtains-for-energy-efficiency-in-the-uk-2026-buying-guid",
+      "title": "Best Thermal Curtains for Energy Efficiency in the UK (2026 Buying Guide)",
+      "description": "Discover the best thermal curtains and linings to reduce heat loss in UK homes. Compare top energy-saving picks based on fit, fabric, and price.",
+      "date": "2027-01-02",
+      "words": 2221,
+      "sources": 6,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-egg-timers-for-perfect-boiling-in-the-uk-2027-buying-guide",
+      "title": "Best Egg Timers for Perfect Boiling in the UK (2027 Buying Guide)",
+      "description": "Discover the best egg timers in the UK for perfect soft, medium, and hard-boiled eggs. Honest guide comparing colour-changing and digital timers.",
+      "date": "2027-01-02",
+      "words": 1684,
+      "sources": 7,
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "slug": "best-loaf-tins-for-bread-making-in-the-uk-2027-buying-guide",
+      "title": "Best Loaf Tins for Bread Making in the UK (2027 Buying Guide)",
+      "description": "Discover the best 1lb and 2lb loaf tins for home bread baking in the UK, comparing heavy carbon steel, black iron, and budget non-stick pans.",
+      "date": "2027-01-02",
+      "words": 1567,
+      "sources": 6,
+      "model": "gemini-3.5-flash"
     }
   ],
   "topics": [
-    "Best Thermal Curtains for Energy Efficiency in the UK (2026 Buying Guide)",
-    "Best Egg Timers for Perfect Boiling in the UK",
-    "Best Loaf Tins for Bread Making in the UK"
+    "Best Window Vacuum Cleaners for Condensation in UK Homes (2027 Buying Guide)",
+    "Best Knife Sharpeners for Japanese and Western Knives in the UK (2027 Buying Guide)",
+    "Best Steam Mops for Hard Floors in the UK (2027 Buying Guide)",
+    "Best Dish Drying Racks for Small Kitchen Countertops in the UK (2027 Buying Guide)",
+    "Best Oven Gloves for High Temperatures in the UK (2027 Buying Guide)",
+    "Best Under-Sink Storage Organisers for UK Kitchens (2027 Buying Guide)",
+    "Best Spice Racks for Small Kitchen Cupboards in the UK (2027 Buying Guide)",
+    "Best Can Openers for Seniors with Arthritis in the UK (2027 Buying Guide)",
+    "Best Silicone Baking Mats for Easy Cleanup in the UK (2027 Buying Guide)",
+    "Best Carpet Cleaners for Pet Stain Removal in the UK (2027 Buying Guide)",
+    "Best Monitor Light Bars for Home Office Desks in the UK (2027 Buying Guide)",
+    "Best Power Strips with Surge Protection and USB-C in the UK (2027 Buying Guide)",
+    "Best Webcams for Remote Working and Zoom Calls in the UK (2027 Buying Guide)",
+    "Best Laptop Cooling Pads for Desk Work in the UK (2027 Buying Guide)",
+    "Best Mechanical Keyboards for Quiet Typing in UK Home Offices (2027 Buying Guide)",
+    "Best Step Ladders for Household DIY and Decorating in the UK (2027 Buying Guide)",
+    "Best Stud Finders for Plasterboard Walls in UK Homes (2027 Buying Guide)",
+    "Best Spirit Levels for DIY and Shelf Fitting in the UK (2027 Buying Guide)",
+    "Best Cordless Oscillating Multi-Tools for Home DIY in the UK (2027 Buying Guide)",
+    "Best Tape Measures for Tradespeople and DIY in the UK (2027 Buying Guide)",
+    "Best Travel Cots for Lightweight Family Trips in the UK (2027 Buying Guide)",
+    "Best Baby Carriers for Long Walks and Hiking in the UK (2027 Buying Guide)",
+    "Best Baby Safety Gates for Narrow Stairs in UK Homes (2027 Buying Guide)",
+    "Best No-Pull Dog Harnesses for Large Dogs in the UK (2027 Buying Guide)",
+    "Best Hooded Cat Litter Trays for Odour Control in the UK (2027 Buying Guide)",
+    "Best Pet Hair Removers for Sofas and Carpets in the UK (2027 Buying Guide)",
+    "Best Dog Cooling Mats for Warm UK Summers (2027 Buying Guide)",
+    "Best Camping Lanterns for Family Tents in the UK (2027 Buying Guide)",
+    "Best Garden Kneelers with Handles for Weeding in the UK (2027 Buying Guide)",
+    "Best Solar Decking Lights for UK Gardens (2027 Buying Guide)"
   ],
   "history": [
     "2026-12-02: опубликовано «Best Air Fryers for Small Kitchens in the UK (2026 Buying Guide)» (1067 слов, 5 источников, gemini-3.5-flash-lite)",
@@ -907,6 +961,10 @@
     "2027-01-01: опубликовано «Best Casserole Dishes for One-Pot Meals in the UK (2027 Buying Guide)» (2690 слов, 8 источников, gemini-3.5-flash)",
     "2027-01-01: опубликовано «Best Saucepan Sets for Induction Hobs in the UK (2027 Buying Guide)» (2428 слов, 6 источников, gemini-3.5-flash)",
     "2027-01-01: опубликовано «Best Whisks for Smooth Batter in the UK (2027 Buying Guide)» (2405 слов, 8 источников, gemini-3.5-flash)",
-    "2027-01-01: опубликовано 3 из 3, ошибок: 1"
+    "2027-01-01: опубликовано 3 из 3, ошибок: 1",
+    "2027-01-02: опубликовано «Best Thermal Curtains for Energy Efficiency in the UK (2026 Buying Guide)» (2221 слов, 6 источников, gemini-3.5-flash)",
+    "2027-01-02: опубликовано «Best Egg Timers for Perfect Boiling in the UK (2027 Buying Guide)» (1684 слов, 7 источников, gemini-3.5-flash)",
+    "2027-01-02: опубликовано «Best Loaf Tins for Bread Making in the UK (2027 Buying Guide)» (1567 слов, 6 источников, gemini-3.5-flash)",
+    "2027-01-02: опубликовано 3 из 3"
   ]
 }
